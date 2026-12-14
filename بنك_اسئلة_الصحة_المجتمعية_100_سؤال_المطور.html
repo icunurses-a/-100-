@@ -1,0 +1,1704 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>بنك أسئلة الصحة المجتمعية الشامل (100 سؤال) - النسخة التفاعلية المتطورة</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;700;800;900&family=IBM+Plex+Sans+Arabic:wght@400;500;600;700&family=Tajawal:wght@400;500;700;800&display=swap" rel="stylesheet">
+  <script type="text/javascript" src="https://gc.kis.v2.scr.kaspersky-labs.com/FD126C42-EBFA-4E12-B309-BB3FDD723AC1/main.js?attr=OVwIJVavTfyy9SMpeIwA2zUX0wHQNjqjflatALIM1JoJw8xoaYrmJng0EuBuPUKBILsdrhUawS6UNqeFw_1BGWjya_QEJz_ZOxzqudTAMi8UzqvpL5wdgiEThPOxT2BACPF_0Bcm2aW8XyEOyLBm578ZhlX69sZPcwbSPu17aerB3x1ibtd25_fc8n9VCGRm5Xv1mhyjpMvl6lz3xlKGqrv0x2hexb9CKzypxVsD6lZGsoeVhcMu0ZHS2p6CkXJO_ZizPg860j6DkuDtoEoO9AAi9z2UBhbHITKCkxL2zAi1Qy_yGEOWJbOPf0JqjfXwpHF3sWRfqFER1XPQX4gkgCSQeCczUwJ5LraB8jMpeJn5xYFKRVmk3PbKZL94UE25k3HBO1Cd3NBwom7kUqzVE-8qhmG2YpNJjqEmE4oPyb6RHHc2kfwU2uEfAuqrHrM2aEjV8hDl5Vi13UWr3WSUElXQ4vaXd0T5ENwTztcy430FZBsQO_le1jjbGK-aCFNp4lDe-w6zlQBhQ0qi8Sbp_1ARu1n77in612qAzZmqlS-Eu9yRjgtmXFtlr7TsxXEj" charset="UTF-8"></script><link rel="stylesheet" crossorigin="anonymous" href="https://gc.kis.v2.scr.kaspersky-labs.com/E3E8934C-235A-4B0E-825A-35A08381A191/abn/main.css?attr=aHR0cHM6Ly9jb250cmlidXRpb24udXNlcmNvbnRlbnQuZ29vZ2xlLmNvbS9kb3dubG9hZD9jPUNneGlZWEprWDNOMGIzSmhaMlVTVUJJTmNtVnpjRzl1YzJWZlpHRjBZUm9fQ2pCbFpHTTFORGRoTjJFek9HRmtNbU5rTURBd05qWXlPV1UzWWpZNE5UaGxNVEF6Wm1Jd05USmtaV0l6T1RJMk1UQVNDeElIRVAzZ3B1TGFCeGdCJmZpbGVuYW1lPSVEOCVBOCVEOSU4NiVEOSU4M18lRDglQTclRDglQjMlRDglQTYlRDklODQlRDglQTlfJUQ4JUE3JUQ5JTg0JUQ4JUI1JUQ4JUFEJUQ4JUE5XyVEOCVBNyVEOSU4NCVEOSU4NSVEOCVBQyVEOCVBQSVEOSU4NSVEOCVCOSVEOSU4QSVEOCVBOV8xMDBfJUQ4JUIzJUQ4JUE0JUQ4JUE3JUQ5JTg0XyVEOCVBNyVEOSU4NCVEOSU4NSVEOCVCNyVEOSU4OCVEOCVCMS5odG1sJm9waT0xMDMxMzUwNTA"/><style>
+    :root {
+      --primary: #0f4c5c;
+      --primary-light: #1b6ca8;
+      --primary-glow: rgba(14, 165, 233, 0.35);
+      --accent: #0ea5e9;
+      --accent-2: #10b981;
+      --highlight-bg: #e0f2fe;
+      --highlight-border: #38bdf8;
+      --highlight-text: #0369a1;
+      --bg: #f1f5f9;
+      --bg-pattern: radial-gradient(circle at 15% 15%, rgba(14, 165, 233, 0.07) 0%, transparent 45%), radial-gradient(circle at 85% 80%, rgba(16, 185, 129, 0.07) 0%, transparent 45%);
+      --card: #ffffff;
+      --card-glass: rgba(255, 255, 255, 0.92);
+      --text: #0f172a;
+      --muted: #64748b;
+      --border: #cbd5e1;
+      --opt-bg: #f8fafc;
+      --opt-hover: #e0f2fe;
+      --correct-bg: #dcfce7;
+      --correct-border: #16a34a;
+      --correct-text: #15803d;
+      --wrong-bg: #fee2e2;
+      --wrong-border: #dc2626;
+      --wrong-text: #b91c1c;
+      --header-grad: linear-gradient(135deg, #092c38 0%, #0f4c5c 50%, #1b6ca8 100%);
+      --radius-card: 18px;
+      --radius-opt: 12px;
+      --shadow-card: 0 8px 25px -5px rgba(15, 23, 42, 0.07), 0 4px 10px -6px rgba(15, 23, 42, 0.04);
+      --font-main: 'Cairo', 'Tajawal', -apple-system, BlinkMacSystemFont, sans-serif;
+    }
+
+    /* ثيم 2: الوضع الليلي الملكي (Dark Slate) */
+    [data-theme="dark"] {
+      --primary: #38bdf8;
+      --primary-light: #0284c7;
+      --primary-glow: rgba(56, 189, 248, 0.4);
+      --accent: #38bdf8;
+      --accent-2: #34d399;
+      --highlight-bg: rgba(56, 189, 248, 0.14);
+      --highlight-border: #38bdf8;
+      --highlight-text: #7dd3fc;
+      --bg: #0b1120;
+      --bg-pattern: radial-gradient(circle at 20% 10%, rgba(56, 189, 248, 0.12) 0%, transparent 50%), radial-gradient(circle at 80% 90%, rgba(16, 185, 129, 0.1) 0%, transparent 50%);
+      --card: #1e293b;
+      --card-glass: rgba(30, 41, 59, 0.92);
+      --text: #f1f5f9;
+      --muted: #94a3b8;
+      --border: #334155;
+      --opt-bg: #0f172a;
+      --opt-hover: #1e3a5f;
+      --correct-bg: rgba(22, 163, 74, 0.22);
+      --correct-border: #22c55e;
+      --correct-text: #86efac;
+      --wrong-bg: rgba(220, 38, 38, 0.22);
+      --wrong-border: #ef4444;
+      --wrong-text: #fca5a5;
+      --header-grad: linear-gradient(135deg, #020617 0%, #0f172a 55%, #1e3a8a 100%);
+      --shadow-card: 0 10px 30px -5px rgba(0, 0, 0, 0.5);
+    }
+
+    /* ثيم 3: الزمرد الطبي (Emerald Clinical) */
+    [data-theme="emerald"] {
+      --primary: #047857;
+      --primary-light: #059669;
+      --primary-glow: rgba(16, 185, 129, 0.35);
+      --accent: #10b981;
+      --accent-2: #0d9488;
+      --highlight-bg: #d1fae5;
+      --highlight-border: #10b981;
+      --highlight-text: #065f46;
+      --bg: #ecfdf5;
+      --bg-pattern: radial-gradient(circle at 10% 20%, rgba(16, 185, 129, 0.1) 0%, transparent 45%);
+      --card: #ffffff;
+      --card-glass: rgba(255, 255, 255, 0.94);
+      --text: #064e3b;
+      --muted: #4b5563;
+      --border: #a7f3d0;
+      --opt-bg: #f0fdf4;
+      --opt-hover: #d1fae5;
+      --header-grad: linear-gradient(135deg, #064e3b 0%, #047857 55%, #0d9488 100%);
+    }
+
+    /* ثيم 4: البنفسجي الأكاديمي (Royal Indigo) */
+    [data-theme="royal"] {
+      --primary: #4f46e5;
+      --primary-light: #7c3aed;
+      --primary-glow: rgba(124, 58, 237, 0.35);
+      --accent: #8b5cf6;
+      --accent-2: #ec4899;
+      --highlight-bg: #ede9fe;
+      --highlight-border: #8b5cf6;
+      --highlight-text: #5b21b6;
+      --bg: #f5f3ff;
+      --bg-pattern: radial-gradient(circle at 85% 15%, rgba(139, 92, 246, 0.1) 0%, transparent 45%);
+      --card: #ffffff;
+      --card-glass: rgba(255, 255, 255, 0.94);
+      --text: #1e1b4b;
+      --muted: #6b7280;
+      --border: #ddd6fe;
+      --opt-bg: #faf5ff;
+      --opt-hover: #ede9fe;
+      --header-grad: linear-gradient(135deg, #1e1b4b 0%, #4338ca 50%, #7c3aed 100%);
+    }
+
+    /* ثيم 5: الورقي الدافئ (Warm Sepia Study) */
+    [data-theme="sepia"] {
+      --primary: #78350f;
+      --primary-light: #b45309;
+      --primary-glow: rgba(217, 119, 6, 0.3);
+      --accent: #d97706;
+      --accent-2: #15803d;
+      --highlight-bg: #fef3c7;
+      --highlight-border: #f59e0b;
+      --highlight-text: #92400e;
+      --bg: #fdf8f0;
+      --bg-pattern: none;
+      --card: #fffdf9;
+      --card-glass: rgba(255, 253, 249, 0.96);
+      --text: #292524;
+      --muted: #57534e;
+      --border: #e7e5e4;
+      --opt-bg: #faf6ee;
+      --opt-hover: #fef3c7;
+      --header-grad: linear-gradient(135deg, #451a03 0%, #78350f 55%, #b45309 100%);
+    }
+
+    /* ثيم 6: سايبر نيون (Cyber Neon) */
+    [data-theme="neon"] {
+      --primary: #00f5d4;
+      --primary-light: #00bbf9;
+      --primary-glow: rgba(0, 245, 212, 0.5);
+      --accent: #f15bb5;
+      --accent-2: #fee440;
+      --highlight-bg: rgba(0, 245, 212, 0.12);
+      --highlight-border: #00f5d4;
+      --highlight-text: #00f5d4;
+      --bg: #090a0f;
+      --bg-pattern: radial-gradient(circle at 20% 20%, rgba(241, 91, 181, 0.14) 0%, transparent 45%), radial-gradient(circle at 80% 80%, rgba(0, 245, 212, 0.14) 0%, transparent 45%);
+      --card: #121520;
+      --card-glass: rgba(18, 21, 32, 0.92);
+      --text: #f8fafc;
+      --muted: #94a3b8;
+      --border: #262b40;
+      --opt-bg: #181c2b;
+      --opt-hover: #22283d;
+      --correct-bg: rgba(0, 245, 212, 0.18);
+      --correct-border: #00f5d4;
+      --correct-text: #00f5d4;
+      --wrong-bg: rgba(241, 91, 181, 0.2);
+      --wrong-border: #f15bb5;
+      --wrong-text: #ff70c6;
+      --header-grad: linear-gradient(135deg, #090a0f 0%, #1a103c 50%, #0d2b3e 100%);
+      --shadow-card: 0 0 25px rgba(0, 245, 212, 0.12);
+    }
+
+    /* أنماط التصميم (Design Styles) */
+    [data-design="sharp"] {
+      --radius-card: 4px;
+      --radius-opt: 4px;
+    }
+    [data-design="pill"] {
+      --radius-card: 28px;
+      --radius-opt: 24px;
+    }
+    [data-design="glass"] .q-card {
+      background: var(--card-glass);
+      backdrop-filter: blur(14px);
+      -webkit-backdrop-filter: blur(14px);
+      border: 1.5px solid rgba(255, 255, 255, 0.25);
+    }
+    [data-design="bordered"] .q-card {
+      border-width: 2.5px;
+      box-shadow: 6px 6px 0px var(--primary);
+    }
+
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+      font-family: var(--font-main);
+    }
+
+    body {
+      background-color: var(--bg);
+      background-image: var(--bg-pattern);
+      background-attachment: fixed;
+      color: var(--text);
+      line-height: 1.7;
+      padding-bottom: 90px;
+      transition: background-color 0.35s ease, color 0.35s ease;
+      overflow-x: hidden;
+    }
+
+    /* شريط الرأس */
+    header {
+      background: var(--header-grad);
+      color: #fff;
+      padding: 28px 20px 24px;
+      text-align: center;
+      box-shadow: 0 6px 20px rgba(0, 0, 0, 0.18);
+      position: relative;
+      overflow: hidden;
+    }
+
+    header::after {
+      content: "";
+      position: absolute;
+      inset: 0;
+      background: linear-gradient(90deg, transparent, rgba(255,255,255,0.06), transparent);
+      pointer-events: none;
+    }
+
+    header h1 {
+      font-size: 1.8rem;
+      margin-bottom: 6px;
+      font-weight: 900;
+      letter-spacing: -0.3px;
+    }
+
+    header p {
+      font-size: 0.96rem;
+      color: rgba(255, 255, 255, 0.88);
+      max-width: 820px;
+      margin: 0 auto;
+    }
+
+    /* شريط التحكم المثبت */
+    .sticky-bar {
+      position: sticky;
+      top: 0;
+      z-index: 200;
+      background: var(--card-glass);
+      backdrop-filter: blur(12px);
+      -webkit-backdrop-filter: blur(12px);
+      border-bottom: 1px solid var(--border);
+      padding: 10px 16px;
+      box-shadow: 0 4px 16px rgba(0, 0, 0, 0.08);
+    }
+
+    .bar-inner {
+      max-width: 1120px;
+      margin: 0 auto;
+      display: flex;
+      flex-direction: column;
+      gap: 10px;
+    }
+
+    .bar-row {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 8px;
+    }
+
+    .stats {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px;
+      align-items: center;
+      font-size: 0.86rem;
+      font-weight: 700;
+    }
+
+    .stat-badge {
+      padding: 4px 11px;
+      border-radius: 999px;
+      background: var(--opt-bg);
+      color: var(--text);
+      border: 1px solid var(--border);
+      transition: transform 0.2s ease;
+    }
+
+    .stat-badge.correct {
+      background: var(--correct-bg);
+      color: var(--correct-text);
+      border-color: var(--correct-border);
+    }
+
+    .stat-badge.wrong {
+      background: var(--wrong-bg);
+      color: var(--wrong-text);
+      border-color: var(--wrong-border);
+    }
+
+    .controls-group {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 6px;
+      align-items: center;
+    }
+
+    select, button.ctrl-btn {
+      padding: 6px 12px;
+      border-radius: 10px;
+      border: 1.5px solid var(--border);
+      font-size: 0.84rem;
+      font-weight: 700;
+      cursor: pointer;
+      transition: all 0.2s cubic-bezier(0.22, 1, 0.36, 1);
+      background: var(--card);
+      color: var(--text);
+      display: inline-flex;
+      align-items: center;
+      gap: 5px;
+    }
+
+    select:hover, button.ctrl-btn:hover {
+      border-color: var(--primary);
+      transform: translateY(-1px);
+      box-shadow: 0 3px 10px var(--primary-glow);
+    }
+
+    .btn-primary {
+      background: var(--primary) !important;
+      color: #fff !important;
+      border-color: var(--primary) !important;
+    }
+    [data-theme="neon"] .btn-primary {
+      color: #090a0f !important;
+    }
+
+    .btn-active {
+      background: var(--accent) !important;
+      color: #fff !important;
+      border-color: var(--accent) !important;
+      box-shadow: 0 0 12px var(--primary-glow);
+    }
+
+    .progress-wrap {
+      max-width: 1120px;
+      margin: 4px auto 0;
+      height: 7px;
+      background: var(--border);
+      border-radius: 999px;
+      overflow: hidden;
+    }
+
+    .progress-fill {
+      height: 100%;
+      width: 0%;
+      background: linear-gradient(90deg, var(--accent), var(--accent-2));
+      transition: width 0.35s cubic-bezier(0.22, 1, 0.36, 1);
+    }
+
+    /* لوحة تخصيص المظهر والثيمات (Drawer / Panel) */
+    .studio-panel {
+      display: none;
+      max-width: 1120px;
+      margin: 12px auto 0;
+      padding: 16px;
+      background: var(--card);
+      border: 1.5px solid var(--primary);
+      border-radius: 16px;
+      box-shadow: 0 12px 30px rgba(0,0,0,0.15);
+      animation: slideDown 0.25s ease;
+    }
+    .studio-panel.open {
+      display: block;
+    }
+
+    @keyframes slideDown {
+      from { opacity: 0; transform: translateY(-10px); }
+      to { opacity: 1; transform: translateY(0); }
+    }
+
+    .studio-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(210px, 1fr));
+      gap: 14px;
+    }
+
+    .studio-box {
+      background: var(--opt-bg);
+      border: 1px solid var(--border);
+      border-radius: 12px;
+      padding: 10px 12px;
+    }
+
+    .studio-box label {
+      display: block;
+      font-size: 0.8rem;
+      font-weight: 800;
+      color: var(--primary);
+      margin-bottom: 6px;
+    }
+
+    .swatch-row {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 6px;
+    }
+
+    .swatch-btn {
+      width: 28px;
+      height: 28px;
+      border-radius: 50%;
+      border: 2px solid #fff;
+      box-shadow: 0 0 0 1.5px var(--border);
+      cursor: pointer;
+      transition: transform 0.18s ease;
+    }
+    .swatch-btn:hover, .swatch-btn.active {
+      transform: scale(1.18);
+      box-shadow: 0 0 0 2.5px var(--text);
+    }
+
+    .container {
+      max-width: 1040px;
+      margin: 22px auto;
+      padding: 0 16px;
+    }
+
+    /* بطاقة مرجع الصورة التفاعلي من الملف */
+    .ref-image-card {
+      background: var(--card);
+      border: 1.5px solid var(--highlight-border);
+      border-radius: var(--radius-card);
+      margin-bottom: 20px;
+      overflow: hidden;
+      box-shadow: var(--shadow-card);
+    }
+
+    .ref-header {
+      background: var(--highlight-bg);
+      color: var(--highlight-text);
+      padding: 12px 18px;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      cursor: pointer;
+      font-weight: 800;
+      font-size: 0.95rem;
+    }
+
+    .ref-body {
+      padding: 16px;
+      display: none;
+      text-align: center;
+      background: var(--card);
+    }
+    .ref-body.open {
+      display: block;
+    }
+
+    .ref-svg-wrap {
+      max-width: 100%;
+      overflow-x: auto;
+      border-radius: 12px;
+      border: 1px solid var(--border);
+      background: #ffffff;
+      padding: 10px;
+      cursor: zoom-in;
+      transition: transform 0.25s ease;
+    }
+    .ref-svg-wrap.zoomed {
+      transform: scale(1.18);
+      transform-origin: top center;
+      cursor: zoom-out;
+      z-index: 50;
+      position: relative;
+      box-shadow: 0 15px 40px rgba(0,0,0,0.25);
+    }
+
+    /* طرق العرض المختلفة (View Modes) */
+    .quiz-grid-2 {
+      display: grid;
+      grid-template-columns: repeat(2, 1fr);
+      gap: 16px;
+    }
+    @media (max-width: 820px) {
+      .quiz-grid-2 { grid-template-columns: 1fr; }
+    }
+
+    .quiz-compact .q-card {
+      padding: 14px 16px;
+      margin-bottom: 10px;
+    }
+    .quiz-compact .q-text {
+      font-size: 0.98rem;
+      margin-bottom: 8px;
+    }
+    .quiz-compact .options {
+      grid-template-columns: repeat(2, 1fr);
+      gap: 7px;
+    }
+    @media (max-width: 680px) {
+      .quiz-compact .options { grid-template-columns: 1fr; }
+    }
+    .quiz-compact .opt-btn {
+      padding: 7px 10px;
+      font-size: 0.88rem;
+    }
+
+    /* شريط التنقل لوضع البطاقة الواحدة (Single Card / Flashcard Mode) */
+    .single-nav {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 10px;
+      background: var(--card);
+      border: 1.5px solid var(--border);
+      border-radius: 14px;
+      padding: 12px 16px;
+      margin-bottom: 16px;
+      box-shadow: var(--shadow-card);
+    }
+
+    /* بطاقة السؤال */
+    .q-card {
+      background: var(--card);
+      border: 1.5px solid var(--border);
+      border-radius: var(--radius-card);
+      padding: 22px;
+      margin-bottom: 18px;
+      box-shadow: var(--shadow-card);
+      transition: transform 0.22s ease, box-shadow 0.22s ease, border-color 0.22s ease;
+      position: relative;
+    }
+
+    .q-card:hover {
+      border-color: var(--accent);
+      box-shadow: 0 12px 28px -6px var(--primary-glow);
+    }
+
+    .q-meta {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: space-between;
+      align-items: center;
+      gap: 8px;
+      margin-bottom: 12px;
+    }
+
+    .q-num {
+      background: var(--primary);
+      color: #fff;
+      font-weight: 800;
+      font-size: 0.84rem;
+      padding: 3px 12px;
+      border-radius: 999px;
+    }
+    [data-theme="neon"] .q-num {
+      color: #090a0f;
+    }
+
+    .tags {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 6px;
+      align-items: center;
+    }
+
+    .topic-tag {
+      background: var(--opt-bg);
+      color: var(--muted);
+      border: 1px solid var(--border);
+      font-size: 0.78rem;
+      font-weight: 700;
+      padding: 2px 10px;
+      border-radius: 6px;
+    }
+
+    .hl-tag {
+      background: var(--highlight-bg);
+      color: var(--highlight-text);
+      border: 1px solid var(--highlight-border);
+      font-size: 0.78rem;
+      font-weight: 800;
+      padding: 2px 10px;
+      border-radius: 6px;
+    }
+
+    .q-text {
+      font-size: 1.1rem;
+      font-weight: 800;
+      color: var(--text);
+      margin-bottom: 15px;
+    }
+
+    .options {
+      display: grid;
+      grid-template-columns: 1fr;
+      gap: 10px;
+    }
+
+    /* التأثيرات البصرية المتطورة على أزرار الإجابات (Hover & Click Visual Effects) */
+    .opt-btn {
+      position: relative;
+      overflow: hidden;
+      display: flex;
+      align-items: center;
+      gap: 12px;
+      width: 100%;
+      text-align: right;
+      background: var(--opt-bg);
+      border: 1.5px solid var(--border);
+      border-radius: var(--radius-opt);
+      padding: 13px 16px;
+      font-size: 0.98rem;
+      font-weight: 600;
+      color: var(--text);
+      cursor: pointer;
+      transition: transform 0.2s cubic-bezier(0.22, 1, 0.36, 1),
+                  box-shadow 0.22s ease,
+                  border-color 0.2s ease,
+                  background-color 0.2s ease;
+    }
+
+    /* شعاع ضوئي يمر عند التمرير بالماوس */
+    .opt-btn::before {
+      content: "";
+      position: absolute;
+      top: 0;
+      right: -100%;
+      width: 65%;
+      height: 100%;
+      background: linear-gradient(90deg, transparent, rgba(255, 255, 255, 0.45), transparent);
+      transform: skewX(-25deg);
+      transition: right 0.55s ease;
+      pointer-events: none;
+    }
+
+    .opt-btn:hover:not(:disabled)::before {
+      right: 140%;
+    }
+
+    /* شريط جانبي متوهج عند تمرير الماوس */
+    .opt-btn::after {
+      content: "";
+      position: absolute;
+      right: 0;
+      top: 15%;
+      height: 70%;
+      width: 4px;
+      border-radius: 4px;
+      background: var(--accent);
+      transform: scaleY(0);
+      transition: transform 0.2s ease;
+    }
+
+    .opt-btn:hover:not(:disabled)::after {
+      transform: scaleY(1);
+    }
+
+    .opt-btn:hover:not(:disabled) {
+      background: var(--opt-hover);
+      border-color: var(--accent);
+      transform: translateX(-5px) scale(1.008);
+      box-shadow: 0 6px 18px var(--primary-glow);
+    }
+
+    .opt-btn:active:not(:disabled) {
+      transform: translateX(-2px) scale(0.985);
+    }
+
+    .opt-btn:disabled {
+      cursor: default;
+    }
+
+    .opt-letter {
+      flex-shrink: 0;
+      width: 30px;
+      height: 30px;
+      border-radius: 50%;
+      background: var(--border);
+      color: var(--text);
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      font-weight: 800;
+      font-size: 0.88rem;
+      transition: all 0.22s ease;
+    }
+
+    .opt-btn:hover:not(:disabled) .opt-letter {
+      background: var(--accent);
+      color: #fff;
+      transform: rotate(-8deg) scale(1.1);
+      box-shadow: 0 0 10px var(--primary-glow);
+    }
+
+    /* تأثير موجة النقر (Click Ripple) */
+    .click-ripple {
+      position: absolute;
+      border-radius: 50%;
+      background: rgba(14, 165, 233, 0.45);
+      transform: scale(0);
+      animation: rippleAnim 0.6s linear;
+      pointer-events: none;
+    }
+
+    @keyframes rippleAnim {
+      to {
+        transform: scale(4);
+        opacity: 0;
+      }
+    }
+
+    /* حركات الإجابة الصحيحة والخاطئة */
+    .opt-btn.correct {
+      background: var(--correct-bg);
+      border-color: var(--correct-border);
+      color: var(--correct-text);
+      font-weight: 800;
+      animation: popSuccess 0.42s cubic-bezier(0.175, 0.885, 0.32, 1.275);
+      box-shadow: 0 0 18px rgba(22, 163, 74, 0.28);
+    }
+
+    .opt-btn.correct .opt-letter {
+      background: var(--correct-border);
+      color: #fff;
+    }
+
+    .opt-btn.wrong {
+      background: var(--wrong-bg);
+      border-color: var(--wrong-border);
+      color: var(--wrong-text);
+      font-weight: 800;
+      animation: shakeWrong 0.4s ease;
+      box-shadow: 0 0 16px rgba(220, 38, 38, 0.25);
+    }
+
+    .opt-btn.wrong .opt-letter {
+      background: var(--wrong-border);
+      color: #fff;
+    }
+
+    @keyframes popSuccess {
+      0% { transform: scale(0.96); }
+      55% { transform: scale(1.025); }
+      100% { transform: scale(1); }
+    }
+
+    @keyframes shakeWrong {
+      0%, 100% { transform: translateX(0); }
+      20% { transform: translateX(7px); }
+      40% { transform: translateX(-7px); }
+      60% { transform: translateX(5px); }
+      80% { transform: translateX(-5px); }
+    }
+
+    .explanation {
+      display: none;
+      margin-top: 14px;
+      padding: 13px 16px;
+      border-radius: 12px;
+      background: var(--correct-bg);
+      border-right: 4px solid var(--correct-border);
+      font-size: 0.94rem;
+      color: var(--text);
+      animation: fadeInExp 0.3s ease;
+    }
+
+    .explanation.wrong-exp {
+      background: var(--wrong-bg);
+      border-right-color: var(--wrong-border);
+    }
+
+    @keyframes fadeInExp {
+      from { opacity: 0; transform: translateY(6px); }
+      to { opacity: 1; transform: translateY(0); }
+    }
+
+    /* جزيئات الاحتفال البصرية عند النقر */
+    .sparkle-particle {
+      position: fixed;
+      pointer-events: none;
+      z-index: 9999;
+      border-radius: 50%;
+      animation: flyParticle 0.75s cubic-bezier(0.16, 1, 0.3, 1) forwards;
+    }
+
+    @keyframes flyParticle {
+      0% { transform: translate(0, 0) scale(1); opacity: 1; }
+      100% { transform: translate(var(--dx), var(--dy)) scale(0); opacity: 0; }
+    }
+
+    /* ============================================================
+       نظام قلم الليزر وأداة التحديد الاحترافي عالي الدقة
+       ============================================================ */
+    #annotationCanvas {
+      position: fixed;
+      top: 0;
+      left: 0;
+      width: 100vw;
+      height: 100vh;
+      z-index: 900;
+      pointer-events: none;
+    }
+
+    #annotationCanvas.active-draw {
+      pointer-events: auto;
+      cursor: crosshair;
+    }
+
+    #laserDot {
+      position: fixed;
+      width: 18px;
+      height: 18px;
+      border-radius: 50%;
+      background: #ff1e1e;
+      box-shadow: 0 0 8px 3px #ff1e1e, 0 0 22px 8px rgba(255, 30, 30, 0.75), 0 0 40px 14px rgba(255, 0, 0, 0.35);
+      pointer-events: none;
+      z-index: 950;
+      transform: translate(-50%, -50%);
+      display: none;
+    }
+
+    #laserDot::after {
+      content: "";
+      position: absolute;
+      inset: 4px;
+      border-radius: 50%;
+      background: #ffffff;
+    }
+
+    .floating-tools {
+      position: fixed;
+      bottom: 18px;
+      left: 50%;
+      transform: translateX(-50%);
+      z-index: 1000;
+      background: var(--card-glass);
+      backdrop-filter: blur(14px);
+      -webkit-backdrop-filter: blur(14px);
+      border: 1.5px solid var(--primary);
+      border-radius: 999px;
+      padding: 7px 14px;
+      display: flex;
+      align-items: center;
+      gap: 8px;
+      box-shadow: 0 10px 30px rgba(0, 0, 0, 0.25);
+      flex-wrap: wrap;
+      justify-content: center;
+      max-width: 96vw;
+    }
+
+    .tool-chip {
+      padding: 6px 12px;
+      border-radius: 999px;
+      border: 1px solid var(--border);
+      background: var(--opt-bg);
+      color: var(--text);
+      font-size: 0.82rem;
+      font-weight: 800;
+      cursor: pointer;
+      display: inline-flex;
+      align-items: center;
+      gap: 5px;
+      transition: all 0.18s ease;
+    }
+
+    .tool-chip:hover {
+      transform: translateY(-2px);
+      border-color: var(--primary);
+    }
+
+    .tool-chip.active {
+      background: #ef4444;
+      color: #fff;
+      border-color: #ef4444;
+      box-shadow: 0 0 14px rgba(239, 68, 68, 0.5);
+    }
+
+    .tool-chip.active-hl {
+      background: #f59e0b;
+      color: #fff;
+      border-color: #f59e0b;
+      box-shadow: 0 0 14px rgba(245, 158, 11, 0.5);
+    }
+
+    .color-dot {
+      width: 20px;
+      height: 20px;
+      border-radius: 50%;
+      border: 2px solid #fff;
+      cursor: pointer;
+      box-shadow: 0 0 0 1px rgba(0,0,0,0.3);
+      transition: transform 0.15s;
+    }
+    .color-dot.selected {
+      transform: scale(1.25);
+      box-shadow: 0 0 0 2px var(--text);
+    }
+
+    .summary-banner {
+      display: none;
+      background: var(--highlight-bg);
+      border: 2px solid var(--accent);
+      border-radius: var(--radius-card);
+      padding: 22px;
+      margin-bottom: 22px;
+      text-align: center;
+    }
+
+    footer.brand-footer {
+      text-align: center;
+      margin-top: 34px;
+      padding: 14px;
+      color: var(--muted);
+      font-size: 0.92rem;
+      font-weight: 700;
+    }
+  </style>
+</head>
+<body data-theme="default" data-design="modern">
+
+<!-- طبقة الليزر والتحديد عالي الدقة -->
+<canvas id="annotationCanvas"></canvas>
+<div id="laserDot"></div>
+
+<header>
+  <h1>بنك أسئلة الصحة المجتمعية الشامل (100 سؤال)</h1>
+  <p>منصة تفاعلية متكاملة تركز على الأجزاء المظللة باللون الأزرق والملاحظات الهامة في ملف المقرر مع المؤثرات السمعية والبصرية وأدوات الشرح</p>
+</header>
+
+<div class="sticky-bar">
+  <div class="bar-inner">
+    <div class="bar-row">
+      <div class="stats">
+        <span class="stat-badge" id="answeredStat">المُجاب: 0 / 100</span>
+        <span class="stat-badge correct" id="correctStat">صحيحة: 0</span>
+        <span class="stat-badge wrong" id="wrongStat">خاطئة: 0</span>
+        <span class="stat-badge" id="scoreStat">النتيجة: 0%</span>
+      </div>
+
+      <div class="controls-group">
+        <!-- طرق العرض -->
+        <select id="viewModeSelect" onchange="changeViewMode()" title="طريقة عرض الأسئلة">
+          <option value="list">عرض: قائمة عمودية</option>
+          <option value="single">عرض: بطاقة سؤال تلو الآخر (تركيز)</option>
+          <option value="grid">عرض: شبكة بطاقات مزدوجة</option>
+          <option value="compact">عرض: مضغوط للمراجعة السريعة</option>
+        </select>
+
+        <!-- تصفية الأسئلة -->
+        <select id="filterSelect" onchange="renderQuestions()" title="تصفية الأسئلة">
+          <option value="all">جميع الأسئلة (100)</option>
+          <option value="highlight">المظللة بالأزرق فقط (95)</option>
+          <option value="unanswered">غير المُجابة</option>
+          <option value="wrong">الأسئلة الخاطئة للمراجعة</option>
+        </select>
+
+        <!-- زر المؤثرات الصوتية -->
+        <button class="ctrl-btn btn-active" id="soundToggleBtn" onclick="toggleSound()">🔊 الصوت: مفعل</button>
+
+        <!-- زر استوديو التصميم والثيمات -->
+        <button class="ctrl-btn" id="studioToggleBtn" onclick="toggleStudio()">🎨 التصميم والثيمات</button>
+
+        <button class="ctrl-btn" onclick="showAllAnswers()">👁️ إظهار الإجابات</button>
+        <button class="ctrl-btn btn-primary" onclick="resetQuiz()">🔄 إعادة</button>
+      </div>
+    </div>
+
+    <!-- لوحة استوديو التصميم والثيمات والألوان -->
+    <div class="studio-panel" id="studioPanel">
+      <div class="studio-grid">
+        <div class="studio-box">
+          <label>🌈 الثيم اللوني العام (Themes)</label>
+          <select id="themeSelect" style="width:100%;" onchange="applyTheme(this.value)">
+            <option value="default">الأزرق الطبي الكلاسيكي (افتراضي)</option>
+            <option value="dark">الوضع الليلي الملكي (Dark Slate)</option>
+            <option value="emerald">الزمرد الصحي (Emerald Clinical)</option>
+            <option value="royal">البنفسجي الأكاديمي (Royal Indigo)</option>
+            <option value="sepia">الورقي الدافئ للقراءة (Warm Sepia)</option>
+            <option value="neon">سايبر نيون الليلي (Cyber Neon)</option>
+          </select>
+        </div>
+
+        <div class="studio-box">
+          <label>💠 نمط التصميم والحواف (Design Style)</label>
+          <select id="designSelect" style="width:100%;" onchange="applyDesign(this.value)">
+            <option value="modern">عصري ناعم (Modern Soft)</option>
+            <option value="glass">زجاجي شفاف (Glassmorphism)</option>
+            <option value="bordered">إطار هندسي بارز (Bold Brutal)</option>
+            <option value="pill">دائري انسيابي (Rounded Pill)</option>
+            <option value="sharp">حواف حادة رسمية (Sharp Academic)</option>
+          </select>
+        </div>
+
+        <div class="studio-box">
+          <label>🖋️ نوع وحجم الخط (Typography)</label>
+          <div style="display:flex; gap:6px;">
+            <select id="fontSelect" style="flex:1;" onchange="applyFont(this.value)">
+              <option value="'Cairo', sans-serif">خط القاهرة (Cairo)</option>
+              <option value="'Tajawal', sans-serif">خط تجوال (Tajawal)</option>
+              <option value="'IBM Plex Sans Arabic', sans-serif">خط آي بي إم (IBM Plex)</option>
+            </select>
+            <select id="fontSizeSelect" style="width:85px;" onchange="applyFontSize(this.value)">
+              <option value="15px">صغير</option>
+              <option value="16px" selected>متوسط</option>
+              <option value="18px">كبير</option>
+              <option value="20px">كبير جداً</option>
+            </select>
+          </div>
+        </div>
+
+        <div class="studio-box">
+          <label>🎯 لون التمييز المخصص (Accent Color)</label>
+          <div class="swatch-row">
+            <button class="swatch-btn active" style="background:#0ea5e9;" onclick="setCustomAccent('#0ea5e9', this)" title="أزرق سماوي"></button>
+            <button class="swatch-btn" style="background:#10b981;" onclick="setCustomAccent('#10b981', this)" title="أخضر زمردي"></button>
+            <button class="swatch-btn" style="background:#8b5cf6;" onclick="setCustomAccent('#8b5cf6', this)" title="بنفسجي"></button>
+            <button class="swatch-btn" style="background:#f59e0b;" onclick="setCustomAccent('#f59e0b', this)" title="ذهبي عنبري"></button>
+            <button class="swatch-btn" style="background:#ec4899;" onclick="setCustomAccent('#ec4899', this)" title="وردي مشرق"></button>
+            <button class="swatch-btn" style="background:#ef4444;" onclick="setCustomAccent('#ef4444', this)" title="أحمر قاني"></button>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <div class="progress-wrap">
+    <div class="progress-fill" id="progressFill"></div>
+  </div>
+</div>
+
+<div class="container">
+  <!-- مرجع صورة تفاعلي مستخلص من محاور الملف المظللة -->
+  <div class="ref-image-card">
+    <div class="ref-header" onclick="toggleRefImage()">
+      <span>🖼️ مرجع الصورة التوضيحي من الملف: خريطة المحاور المظللة بالأزرق (100 سؤال)</span>
+      <span id="refToggleIcon">▼ إظهار المرجع البصري</span>
+    </div>
+    <div class="ref-body" id="refBody">
+      <p style="font-size:0.86rem; color:var(--muted); margin-bottom:10px;">
+        اضغط على الصورة للتكبير/التصغير — توضح هذه الخريطة البصرية توزيع المحاور والمفاهيم المظللة باللون الأزرق في ملف مقرر الصحة المجتمعية:
+      </p>
+      <div class="ref-svg-wrap" id="refSvgWrap" onclick="this.classList.toggle('zoomed')">
+        <svg viewBox="0 0 920 390" width="100%" height="auto" xmlns="http://www.w3.org/2000/svg" style="direction:rtl; font-family:'Cairo',sans-serif;">
+          <defs>
+            <linearGradient id="gHead" x1="0" y1="0" x2="1" y2="0">
+              <stop offset="0%" stop-color="#0b3948"/>
+              <stop offset="100%" stop-color="#1b6ca8"/>
+            </linearGradient>
+            <linearGradient id="gBlue" x1="0" y1="0" x2="0" y2="1">
+              <stop offset="0%" stop-color="#e0f2fe"/>
+              <stop offset="100%" stop-color="#bae6fd"/>
+            </linearGradient>
+          </defs>
+          <rect x="4" y="4" width="912" height="382" rx="16" fill="#f8fafc" stroke="#38bdf8" stroke-width="2.5"/>
+          <rect x="20" y="16" width="880" height="48" rx="12" fill="url(#gHead)"/>
+          <text x="460" y="46" fill="#ffffff" font-size="18" font-weight="800" text-anchor="middle">الخريطة المرجعية للمحاور المظللة بالأزرق في مقرر الصحة المجتمعية</text>
+
+          <!-- العمود 1 -->
+          <rect x="625" y="80" width="275" height="90" rx="12" fill="url(#gBlue)" stroke="#0284c7" stroke-width="2"/>
+          <text x="762" y="106" fill="#0369a1" font-size="14" font-weight="800" text-anchor="middle">1. الأمراض غير المعدية والجوائح (س1–6)</text>
+          <text x="762" y="128" fill="#0f172a" font-size="12" font-weight="600" text-anchor="middle">• الكشف المبكر والتغذية والنشاط البدني</text>
+          <text x="762" y="148" fill="#0f172a" font-size="12" font-weight="600" text-anchor="middle">• العيادات الافتراضية والطب الاتصالي</text>
+
+          <!-- العمود 2 -->
+          <rect x="322" y="80" width="285" height="90" rx="12" fill="url(#gBlue)" stroke="#0284c7" stroke-width="2"/>
+          <text x="464" y="106" fill="#0369a1" font-size="14" font-weight="800" text-anchor="middle">2. الصحة في الحج والعمرة (س7–11)</text>
+          <text x="464" y="128" fill="#0f172a" font-size="12" font-weight="600" text-anchor="middle">• الإجهاد الحراري وضربات الشمس والجفاف</text>
+          <text x="464" y="148" fill="#0f172a" font-size="12" font-weight="600" text-anchor="middle">• اللقاحات قبل السفر وفحص المنافذ وإدارة الحشود</text>
+
+          <!-- العمود 3 -->
+          <rect x="20" y="80" width="285" height="90" rx="12" fill="url(#gBlue)" stroke="#0284c7" stroke-width="2"/>
+          <text x="162" y="106" fill="#0369a1" font-size="14" font-weight="800" text-anchor="middle">3. الصحة النفسية والمعيار الإسلامي (س12–22)</text>
+          <text x="162" y="128" fill="#0f172a" font-size="12" font-weight="600" text-anchor="middle">• المفهوم الإيجابي (الرضا) والسلبي (غياب الأعراض)</text>
+          <text x="162" y="148" fill="#0f172a" font-size="12" font-weight="600" text-anchor="middle">• ثبات المعيار الإسلامي والمنهج الوقائي بالطفولة</text>
+
+          <!-- الصف الثاني - العمود 1 -->
+          <rect x="625" y="186" width="275" height="90" rx="12" fill="url(#gBlue)" stroke="#0284c7" stroke-width="2"/>
+          <text x="762" y="212" fill="#0369a1" font-size="14" font-weight="800" text-anchor="middle">4. التعاطي والإدمان والتأهيل (س23–33)</text>
+          <text x="762" y="234" fill="#0f172a" font-size="12" font-weight="600" text-anchor="middle">• الاعتماد المزمن والأعراض الانسحابية وCBT</text>
+          <text x="762" y="254" fill="#0f172a" font-size="12" font-weight="600" text-anchor="middle">• العوامل الشخصية وتحدي وصمة العار</text>
+
+          <!-- الصف الثاني - العمود 2 -->
+          <rect x="322" y="186" width="285" height="90" rx="12" fill="url(#gBlue)" stroke="#0284c7" stroke-width="2"/>
+          <text x="464" y="212" fill="#0369a1" font-size="14" font-weight="800" text-anchor="middle">5. النظام الصحي السعودي (س34–42)</text>
+          <text x="464" y="234" fill="#0f172a" font-size="12" font-weight="600" text-anchor="middle">• 5 مكونات رئيسية و 8 تحديات (بدون أرقام)</text>
+          <text x="464" y="254" fill="#0f172a" font-size="12" font-weight="600" text-anchor="middle">• الملف الإلكتروني الموحد ودور الرعاية الأولية</text>
+
+          <!-- الصف الثاني - العمود 3 -->
+          <rect x="20" y="186" width="285" height="90" rx="12" fill="url(#gBlue)" stroke="#0284c7" stroke-width="2"/>
+          <text x="162" y="212" fill="#0369a1" font-size="14" font-weight="800" text-anchor="middle">6. الرعاية المنزلية وبطاقة أولوية (س43–53)</text>
+          <text x="162" y="234" fill="#0f172a" font-size="12" font-weight="600" text-anchor="middle">• الذكاء الاصطناعي AI والمشاركة المجتمعية</text>
+          <text x="162" y="254" fill="#0f172a" font-size="12" font-weight="600" text-anchor="middle">• قرحة الفراش والضمادات وبطاقة أولوية</text>
+
+          <!-- الشريط السفلي -->
+          <rect x="20" y="292" width="880" height="78" rx="12" fill="#ecfdf5" stroke="#10b981" stroke-width="2"/>
+          <text x="460" y="318" fill="#065f46" font-size="14" font-weight="800" text-anchor="middle">7. الإسعافات الأولية ورؤية المملكة 2030 (س54–58 + أسئلة التعزيز 59–100)</text>
+          <text x="460" y="340" fill="#0f172a" font-size="12.5" font-weight="600" text-anchor="middle">ضربة الشمس (طلب الإسعاف + التبريد بالماء الفاتر) • حالات التوقف عن CPR • بناء الحدائق والمسارات الرياضية • التكامل بين الصحة والتعليم</text>
+          <text x="460" y="359" fill="#0369a1" font-size="11.5" font-weight="700" text-anchor="middle">★ تم تظليل 95 سؤالاً بالعلامة الزرقاء المطابقة تماماً لتحديدات ملف المقرر الأصلي</text>
+        </svg>
+      </div>
+    </div>
+  </div>
+
+  <!-- شريط التنقل الخاص بوضع البطاقة الواحدة -->
+  <div class="single-nav" id="singleNav" style="display:none;">
+    <button class="ctrl-btn" onclick="stepSingle(-1)">➡️ السؤال السابق</button>
+    <div style="display:flex; align-items:center; gap:8px; font-weight:800;">
+      <span id="singleCounter">سؤال 1 من 100</span>
+      <input type="number" id="jumpInput" min="1" max="100" placeholder="رقم" style="width:65px; padding:4px 8px; border-radius:8px; border:1px solid var(--border); text-align:center;" onchange="jumpToSingle(this.value)">
+    </div>
+    <button class="ctrl-btn btn-primary" onclick="stepSingle(1)">السؤال التالي ⬅️</button>
+  </div>
+
+  <div class="summary-banner" id="summaryBanner">
+    <h2 id="summaryTitle">أحسنت! أكملت جميع الأسئلة</h2>
+    <p id="summaryDesc"></p>
+  </div>
+
+  <div id="quizContainer"></div>
+
+  <footer class="brand-footer">
+    صنع بحب ❤️ عامر الشريف
+  </footer>
+</div>
+
+<!-- شريط أدوات قلم الليزر والتحديد الاحترافي عالي الدقة -->
+<div class="floating-tools" id="floatingTools">
+  <button class="tool-chip" id="btnPointerMode" onclick="setToolMode('none')" title="وضع التصفح والإجابة العادي">🖱️ تصفح</button>
+  <button class="tool-chip" id="btnLaserMode" onclick="setToolMode('laser')" title="مؤشر ليزر احترافي بذيل متلاشٍ">🔴 قلم ليزر</button>
+  <button class="tool-chip" id="btnHighlightMode" onclick="setToolMode('highlighter')" title="قلم تحديد شفاف عالي الدقة">🖍️ تحديد (Highlighter)</button>
+  <button class="tool-chip" id="btnPenMode" onclick="setToolMode('pen')" title="قلم رسم دقيق للشرح">✒️ قلم شرح</button>
+  <button class="tool-chip" id="btnEraserMode" onclick="setToolMode('eraser')" title="ممحاة التحديد">🧽 ممحاة</button>
+
+  <span style="width:1px; height:20px; background:var(--border);"></span>
+
+  <!-- ألوان القلم والتحديد -->
+  <span class="color-dot selected" style="background:#ef4444;" onclick="setInkColor('#ef4444', this)" title="أحمر ليزر"></span>
+  <span class="color-dot" style="background:#facc15;" onclick="setInkColor('#facc15', this)" title="أصفر فسفوري"></span>
+  <span class="color-dot" style="background:#22c55e;" onclick="setInkColor('#22c55e', this)" title="أخضر"></span>
+  <span class="color-dot" style="background:#38bdf8;" onclick="setInkColor('#38bdf8', this)" title="أزرق سماوي"></span>
+
+  <!-- سمك الخط -->
+  <select id="strokeSizeSelect" onchange="setStrokeSize(this.value)" style="padding:3px 7px; font-size:0.78rem; border-radius:999px;" title="دقة وحجم الخط">
+    <option value="3">دقيق (3px)</option>
+    <option value="6" selected>متوسط (6px)</option>
+    <option value="16">عريض للتحديد (16px)</option>
+    <option value="26">عريض جداً (26px)</option>
+  </select>
+
+  <button class="tool-chip" onclick="clearCanvas()" title="مسح جميع الرسومات والتحديدات">🗑️ مسح الكل</button>
+</div>
+
+<script>
+  const QUESTIONS = [{"id": 1, "q": "من أبرز استراتيجيات مكافحة الأمراض غير المعدية والمظللة بالأهمية للحد من مضاعفاتها قبل تفاقمها:", "opts": ["إلغاء برامج التوعية الصحية في المدارس", "الاعتماد الكلي على العلاجات الدوائية المستوردة", "الاقتصار على العلاج الجراحي في المستشفيات التخصصية", "الكشف المبكر عن الأمراض غير المعدية وعواملها"], "ans": 3, "topic": "التحديات الصحية (الأمراض غير المعدية)", "highlight": true, "exp": "يُعد الكشف المبكر عن الأمراض غير المعدية وعواملها من الاستراتيجيات الأساسية والمحددة بالأزرق في الشريحة (13) من المحاضرة السابعة."}, {"id": 2, "q": "لتعزيز أنماط الحياة الصحية والوقاية من الأمراض غير المعدية بين مختلف فئات المجتمع، تركز الاستراتيجيات على:", "opts": ["تعزيز التغذية الصحية وممارسة النشاط البدني بين مختلف فئات المجتمع", "توحيد النظام الغذائي لجميع الفئات العمرية دون استثناء", "الاعتماد على المكملات الغذائية بدلاً من الغذاء المتوازن", "منع ممارسة الرياضة لكبار السن وأصحاب الأمراض المزمنة"], "ans": 0, "topic": "التحديات الصحية (الأمراض غير المعدية)", "highlight": true, "exp": "نُصّ في الشريحة (13) المظللة على تعزيز التغذية الصحية وممارسة النشاط البدني بين مختلف فئات المجتمع."}, {"id": 3, "q": "أي مما يلي يُعد مثالاً على التشريعات التي تعمل على خفض عوامل الخطر للأمراض غير المعدية؟", "opts": ["قوانين توسيم الأغذية والمشروبات والإعلان عن الوجبات السريعة وقوانين مكافحة التدخين", "قوانين تنظيم حركة المرور في الطرق السريعة فقط", "تشريعات استيراد الأجهزة الإلكترونية والاتصالات", "قوانين البناء والتشييد للمناطق الصناعية"], "ans": 0, "topic": "التحديات الصحية (الأمراض غير المعدية)", "highlight": true, "exp": "سن التشريعات التي تعمل على خفض عوامل الخطر تشمل قوانين توسيم الأغذية والمشروبات والإعلان عن الوجبات السريعة وقوانين مكافحة التدخين وقوانين الصحة العامة."}, {"id": 4, "q": "في إطار مكافحة الأمراض غير المعدية، تشمل التشريعات الداعمة للصحة العامة كلاً مما يلي ما عدا:", "opts": ["قوانين الصحة العامة", "قوانين مكافحة التدخين", "تشجيع الإعلانات التجارية للوجبات السريعة والمشروبات المحلاة", "قوانين توسيم الأغذية والمشروبات"], "ans": 2, "topic": "التحديات الصحية (الأمراض غير المعدية)", "highlight": true, "exp": "التشريعات تهدف إلى تنظيم وتقييد الإعلان عن الوجبات السريعة وليس تشجيعه."}, {"id": 5, "q": "من أمثلة التطبيب عن بُعد المستخدمة في استراتيجيات وسياسات مكافحة الجوائح:", "opts": ["توزيع الأدوية يدوياً عبر المدارس", "إغلاق كافة المراكز الصحية الأولية", "إنشاء مستشفيات ميدانية للعزل الجراحي فقط", "العيادات الافتراضية والطب الاتصالي"], "ans": 3, "topic": "مكافحة الجوائح", "highlight": true, "exp": "في شريحة الاستراتيجيات والسياسات لمكافحة الجوائح، تم تظليل (العيادات الافتراضية، والطب الاتصالي) كأمثلة بارزة للتطبيب عن بُعد."}, {"id": 6, "q": "يهدف استخدام العيادات الافتراضية والطب الاتصالي ومنصة طب الأشعة الاتصالي والروبوتات الطبية أثناء الجوائح إلى:", "opts": ["استبدال الكوادر الطبية بالكامل بالذكاء الاصطناعي", "زيادة أعداد المراجعين داخل أقسام الطوارئ", "منع انتشار فيروس كورونا المستجد وتقليل المخالطة المباشرة", "إيقاف الاستشارات الطبية للمرضى المزمنين"], "ans": 2, "topic": "مكافحة الجوائح", "highlight": true, "exp": "تُستخدم هذه الوسائل ضمن التطبيب عن بُعد لمنع انتشار فيروس كورونا المستجد."}, {"id": 7, "q": "يُعد الإجهاد الحراري من أبرز التحديات الصحية المرتبطة بمواسم الحج والعمرة، ويتمثل في:", "opts": ["نقص الأكسجين نتيجة الارتفاع الشاهق عن سطح البحر", "انخفاض درجات الحرارة وحدوث تجمد الأطراف", "ارتفاع درجات الحرارة وزيادة حالات ضربات الشمس والجفاف", "انتشار الأمراض المنقولة بالبعوض في فصل الشتاء"], "ans": 2, "topic": "التحديات الصحية في الحج والعمرة", "highlight": true, "exp": "نُصّ في الشريحة المظللة (محاضرة 8 - شريحة 5) على: الإجهاد الحراري: ارتفاع درجات الحرارة وزيادة حالات ضربات الشمس والجفاف."}, {"id": 8, "q": "ما الحلول الوقائية المحددة لمواجهة تحدي انتقال الأمراض المعدية في مواسم الحج والعمرة؟", "opts": ["تقديم لقاحات إجبارية قبل السفر وتوفير فحوصات صحية عند المنافذ الجوية والبرية", "إلغاء الفحوصات الطبية عند المنافذ الحدودية لتسريع الدخول", "منع دخول الحجاج من جميع الدول دون استثناء", "الاكتفاء بالعلاج بعد ظهور الأعراض داخل المشاعر"], "ans": 0, "topic": "التحديات الصحية في الحج والعمرة", "highlight": true, "exp": "تُظهر الشريحة المظللة (شريحة 6) أن الحلول للأمراض المعدية هي: تقديم لقاحات إجبارية قبل السفر، وتوفير فحوصات صحية عند المنافذ الجوية والبرية."}, {"id": 9, "q": "أين يتم توفير الفحوصات الصحية للقادمين لأداء مناسك الحج والعمرة للحد من انتشار العدوى؟", "opts": ["داخل الفنادق بعد انتهاء المناسك فقط", "عند المنافذ الجوية والبرية", "في المراكز التجارية المحيطة بالحرم", "عند المغادرة إلى بلدانهم فقط"], "ans": 1, "topic": "التحديات الصحية في الحج والعمرة", "highlight": true, "exp": "يتم توفير فحوصات صحية عند المنافذ الجوية والبرية كحل وقائي للأمراض المعدية."}, {"id": 10, "q": "ما الحل التقني المظلل لمواجهة تحدي الحشود والإصابات في مناطق مثل جسر الجمرات والطواف؟", "opts": ["الاعتماد على التقدير العشوائي لحركة الحجاج", "إغلاق جسر الجمرات خلال أوقات الذروة تماماً", "إدارة تدفق الحشود باستخدام تقنيات حديثة", "تقليل أعداد الكوادر الطبية في مناطق الطواف"], "ans": 2, "topic": "التحديات الصحية في الحج والعمرة", "highlight": true, "exp": "في شريحة الحشود والإصابات (شريحة 8)، تم تظليل: إدارة تدفق الحشود باستخدام تقنيات حديثة."}, {"id": 11, "q": "ضمن محور التخطيط المسبق وإدارة الطوارئ في موسم الحج والعمرة، يتم التنسيق المسبق مع بعثات الحجاج من خلال:", "opts": ["إلغاء التواصل مع الجهات الصحية في دول الحجاج", "التعاون مع جهات دولية للتنسيق المسبق مع بعثات الحجاج", "الاعتماد على المبادرات الفردية للحجاج دون تنسيق رسمي", "تأجيل خطط الطوارئ إلى حين وقوع الأزمة الصحية"], "ans": 1, "topic": "التحديات الصحية في الحج والعمرة", "highlight": true, "exp": "نُصّ في الشريحة المظللة (شريحة 12) على: التعاون مع جهات دولية للتنسيق المسبق مع بعثات الحجاج."}, {"id": 12, "q": "يُعرَّف المفهوم الإيجابي للصحة النفسية (Positive Concept of Mental Health) بأنه:", "opts": ["عدم الحاجة إلى التفاعل الاجتماعي مع الأسرة والمجتمع", "مجرد غياب أعراض الاضطرابات العقلية أو النفسية فقط", "حالة من الرضا عن الذات والتوافق الاجتماعي والانفعالي", "القدرة الجسدية على ممارسة الرياضات الشاقة دون تعب"], "ans": 2, "topic": "الصحة النفسية المجتمعية", "highlight": true, "exp": "نُصّ في المصطلحات المظللة (شريحة 3) على: المفهوم الإيجابي للصحة النفسية: حالة من الرضا عن الذات والتوافق الاجتماعي والانفعالي."}, {"id": 13, "q": "وفقاً للشرح التفصيلي في الشريحة (6)، يتسم المفهوم الإيجابي للصحة النفسية بـ:", "opts": ["الثبات النسبي ويكون فيها الفرد راضياً عن نفسه ومتقبلاً لذاته ويحقق التوافق الشخصي والاجتماعي والاتزان الانفعالي", "الاعتماد المطلق على الآخرين في اتخاذ القرارات المصيرية", "التقلب الانفعالي المستمر وعدم القدرة على التكيف مع المحيط", "البرء والخلو التام من أعراض المرض النفسي أو العقلي فقط"], "ans": 0, "topic": "الصحة النفسية المجتمعية", "highlight": true, "exp": "المفهوم الإيجابي المظلل في شريحة 6 هو: الحالة النفسية التي تتسم بالثبات النسبي والتي يكون فيها الفرد راضياً عن نفسه ومتقبلاً لذاته (يحقق التوافق الشخصي والاجتماعي والاتزان الانفعالي)."}, {"id": 14, "q": "يُعرَّف المفهوم السلبي للصحة النفسية (Negative Concept of Mental Health) بأنه:", "opts": ["توظيف قدرات الأفراد واكتشاف مواهبهم وإبداعاتهم", "السعي الدائم لتحقيق المثالية والكمال المطلق", "وجود تكامل وتناسق بين الناحية الجسمية والنفسية والاجتماعية", "غياب أعراض الاضطرابات العقلية أو النفسية"], "ans": 3, "topic": "الصحة النفسية المجتمعية", "highlight": true, "exp": "نُصّ في المصطلحات المظللة (شريحة 3) على: المفهوم السلبي للصحة النفسية: غياب أعراض الاضطرابات العقلية أو النفسية."}, {"id": 15, "q": "ما السلوك السوي في المعيار الإسلامي للصحة النفسية؟", "opts": ["ما يراه الفرد مناسباً له وفق هواه الشخصي", "ما يتفق مع المتوسط الإحصائي لأفراد المجتمع", "مسايرة أعراف الجماعة حتى لو خالفت الشرع", "عمل الواجب أو المباح ابتغاء مرضاة الله"], "ans": 3, "topic": "معايير السواء في المنظور الإسلامي", "highlight": true, "exp": "نُصّ في الشريحة المظللة (شريحة 11): أن السلوك السوي في المعيار الإسلامي هو عمل الواجب أو المباح ابتغاء مرضاة الله."}, {"id": 16, "q": "ما السلوك المنحرف (غير السوي) وفق المعيار الإسلامي؟", "opts": ["السلوك الذي فيه تعدٍ على حدود الله بفعل المحرمات أو المكروهات", "الاختلاف في الرأي مع الوسط الحسابي للمجتمع", "عدم الوصول إلى الكمال المطلق في السلوك", "الالتزام بالقواعد الثابتة عبر الزمان والمكان"], "ans": 0, "topic": "معايير السواء في المنظور الإسلامي", "highlight": true, "exp": "نُصّ في الشريحة المظللة (شريحة 11): أما السلوك المنحرف فهو الذي فيه تعدٍ على حدود الله بفعل المحرمات أو المكروهات."}, {"id": 17, "q": "بماذا يربط المعيار الإسلامي السلوك السوي والسلوك المنحرف؟", "opts": ["يربط السلوك السوي بالفعل الحسن والسلوك المنحرف بالفعل السيء أو القبيح مرهونين بحكم الله فيه", "يربطهما بهوى الفرد ورغباته الشخصية المتغيرة", "يربطهما برضا الجماعة وتغير الثقافات عبر الزمن", "يربطهما بالتوزيع الطبيعي للمنحنى الإحصائي"], "ans": 0, "topic": "معايير السواء في المنظور الإسلامي", "highlight": true, "exp": "يربط المعيار الإسلامي السلوك السوي بالفعل الحسن والسلوك المنحرف بالفعل السيء أو القبيح، ويجعل حسن الفعل أو قبحه مرهونين بحكم الله فيه لا بهوى الفرد أو رضا الجماعة."}, {"id": 18, "q": "تتميز قواعد السلوك في المعيار الإسلامي عن المعايير الوضعية بأنها:", "opts": ["متغيرة بحسب البيئة الجغرافية والعصر الذي يعيش فيه الفرد", "تخضع لتصويت الأغلبية في كل مجتمع", "ذاتية تعتمد على نظرة كل شخص لنفسه دون ضوابط", "ثابتة لا تختلف باختلاف الزمان أو المكان وموضوعية لا تتأثر بتغير الأفراد أو المجتمعات"], "ans": 3, "topic": "معايير السواء في المنظور الإسلامي", "highlight": true, "exp": "يقدم المعيار الإسلامي قواعد للسلوك ثابتة لا تختلف باختلاف الزمان أو المكان وموضوعية لا تتأثر بتغير الأفراد أو المجتمعات؛ لأن الإسلام فصل بين تشريع قواعد السلوك والعمل بها."}, {"id": 19, "q": "لماذا تتصف قواعد السلوك في المعيار الإسلامي بالموضوعية وعدم التأثر بتغير المجتمعات؟", "opts": ["لأنها تقتصر على الجانب البيولوجي للإنسان", "لأنها تُعدَّل دورياً من قبل المؤسسات الاجتماعية", "لأن الإسلام فصل بين تشريع قواعد السلوك والعمل بها", "لأنها تعتمد على الإحصاءات الرقمية الحديثة"], "ans": 2, "topic": "معايير السواء في المنظور الإسلامي", "highlight": true, "exp": "فقد فصل الإسلام بين تشريع قواعد السلوك والعمل بها، مما جعلها موضوعية وثابتة."}, {"id": 20, "q": "كيف تفوّق المعيار الإسلامي على المعايير الوضعية (الذاتية والاجتماعية والإحصائية)؟", "opts": ["اعتمد على المعيار الإحصائي وحده دون غيره", "جمع مميزات المعايير الذاتية والاجتماعية والإحصائية وخلصها من التحيز والفساد والمرض التي قد تصيب الفرد أو الجماعة", "ألغى جميع جوانب التوافق الاجتماعي والنفسي للفرد", "جعل الحكم على السلوك بيد الفرد وحده"], "ans": 1, "topic": "معايير السواء في المنظور الإسلامي", "highlight": true, "exp": "الميزة الثالثة في الشريحة (11): جمع مميزات المعايير الذاتية والاجتماعية والإحصائية وخلصها من التحيز والفساد والمرض التي قد تصيب الفرد أو الجماعة."}, {"id": 21, "q": "على أي مرحلة عمرية يركز المنهج الوقائي في الصحة النفسية ولماذا؟", "opts": ["يركز على مرحلة الشيخوخة لتقليل أمراض الذاكرة فقط", "يركز على مرحلة الشباب الجامعي دون غيرها", "يركز على مرحلة الطفولة لأهميتها في تحقيق النمو السليم", "يركز على مرحلة منتصف العمر لعلاج الاضطرابات المزمنة"], "ans": 2, "topic": "مناهج الصحة النفسية", "highlight": true, "exp": "نُصّ في المنهج الوقائي المظلل (شريحة 14): يركز على مرحلة الطفولة لأهميتها في تحقيق النمو السليم، ويهتم بالأسرة باعتبارها المؤسسة الأولى في التنشئة الاجتماعية."}, {"id": 22, "q": "ما دور المنهج الوقائي تجاه الوالدين ومؤسسات التنشئة الاجتماعية؟", "opts": ["يهتم بتوعية الوالدين في كيفية التعامل مع الأبناء مع عدم إغفال دور مؤسسات التنشئة الأخرى في المجتمع", "يعزل الأبناء عن مؤسسات المجتمع ويقتصر على دور الأسرة فقط", "يركز على العلاج الدوائي للأطفال بدلاً من التوعية الأسرية", "يلغي دور المدرسة والمسجد في التنشئة الاجتماعية"], "ans": 0, "topic": "مناهج الصحة النفسية", "highlight": true, "exp": "نُصّ في المنهج الوقائي المظلل (شريحة 14): يهتم بتوعية الوالدين في كيفية التعامل مع الأبناء، مع عدم إغفال دور مؤسسات التنشئة الأخرى في المجتمع."}, {"id": 23, "q": "يُعرَّف الإدمان بأنه حالة مرضية تُعرف بـ:", "opts": ["الاعتماد الجسدي أو النفسي على مادة معينة تؤثر على سلوك الفرد وقدرته على التوقف", "الاستخدام الطبي المؤقت للدواء تحت إشراف الطبيب", "الالتزام بالنظام الغذائي الصحي المتوازن", "الرغبة الطبيعية في ممارسة الرياضة اليومية"], "ans": 0, "topic": "التعاطي والإدمان", "highlight": true, "exp": "في شريحة المقدمة (محاضرة 10 - شريحة 3)، تم تظليل: تُعرف بالاعتماد الجسدي أو النفسي على مادة معينة."}, {"id": 24, "q": "يُعرَّف الإدمان في شريحة (مفهوم التعاطي والإدمان) بأنه حالة من .......... المزمن تؤدي إلى تغييرات في الدماغ والسلوك:", "opts": ["الاعتماد", "التوازن", "الاستقلالية", "المناعة"], "ans": 0, "topic": "التعاطي والإدمان", "highlight": true, "exp": "نُصّ في الشريحة (5) مع تظليل كلمة (الاعتماد): حالة من الاعتماد المزمن تؤدي إلى تغييرات في الدماغ والسلوك تجعل الفرد غير قادر على التحكم في تعاطي المادة."}, {"id": 25, "q": "ما المقصود بالأعراض الانسحابية (Withdrawal Symptoms)؟", "opts": ["تحسن القدرات العقلية والتركيز بعد زيادة الجرعة", "أعراض جسدية ونفسية تظهر عند التوقف عن تعاطي مادة مسببة للإدمان مثل القلق والاكتئاب والألم الجسدي", "الشعور بالنشوة والسعادة المؤقتة فور تعاطي المادة المخدرة", "الاعتماد المفرط على الأجهزة الرقمية والتطبيقات"], "ans": 1, "topic": "التعاطي والإدمان", "highlight": true, "exp": "تم التأشير بعلامة (هذا كمان) وتظليل الأعراض الانسحابية في الشريحتين (4 و 7): عند التوقف عن المادة، تظهر أعراض مثل القلق، الاكتئاب، والألم الجسدي."}, {"id": 26, "q": "أي من الأعراض التالية يُعد مثالاً على الأعراض الانسحابية عند التوقف عن المادة المسببة للإدمان؟", "opts": ["انخفاض ضغط الدم وتحسن الشهية فوراً", "القلق والاكتئاب والألم الجسدي", "زيادة إفراز الدوبامين والشعور بالنشوة", "تحسن جودة النوم والاسترخاء العضلي"], "ans": 1, "topic": "التعاطي والإدمان", "highlight": true, "exp": "الأعراض الانسحابية المظللة تشمل: القلق، الاكتئاب، والألم الجسدي."}, {"id": 27, "q": "يُعرَّف العلاج السلوكي المعرفي (Cognitive Behavioral Therapy - CBT) بأنه:", "opts": ["استخدام مواد كيميائية بديلة تزيد من الاعتماد الجسدي", "علاج جراحي يهدف إلى استئصال مراكز الشهية في الدماغ", "عزل المريض اجتماعياً ومنعه من التواصل مع أسرته", "أسلوب علاجي يهدف إلى تعديل أنماط التفكير والسلوك المرتبطة بالإدمان"], "ans": 3, "topic": "التعاطي والإدمان", "highlight": true, "exp": "المصطلح المظلل بالأزرق في الشريحة (4): العلاج السلوكي المعرفي (CBT): أسلوب علاجي يهدف إلى تعديل أنماط التفكير والسلوك المرتبطة بالإدمان."}, {"id": 28, "q": "ما الاختصار الإنجليزي المعتمد للعلاج السلوكي المعرفي في علاج الإدمان؟", "opts": ["SFDA", "CBT", "CPR", "EHR"], "ans": 1, "topic": "التعاطي والإدمان", "highlight": true, "exp": "CBT هو اختصار Cognitive Behavioral Therapy (العلاج السلوكي المعرفي)."}, {"id": 29, "q": "تشمل عوامل الخطر الشخصية للإدمان كلاً مما يلي:", "opts": ["الوراثة، ضعف السيطرة الذاتية، وضعف مهارات مواجهة التوتر", "قبول المجتمع لبعض المواد مثل الكحول أو التدخين", "التأثير السلبي للأصدقاء في المدرسة", "ضغوط الحياة وضعف الإشراف الأسري"], "ans": 0, "topic": "عوامل الخطر للإدمان", "highlight": true, "exp": "نُصّ في الشريحة المظللة (شريحة 11): الشخصية: الوراثة، ضعف السيطرة الذاتية، ضعف مهارات مواجهة التوتر."}, {"id": 30, "q": "تُصنَّف (الوراثة وضعف السيطرة الذاتية وضعف مهارات مواجهة التوتر) ضمن عوامل الخطر:", "opts": ["الشخصية", "البيئية", "الثقافية", "الاقتصادية"], "ans": 0, "topic": "عوامل الخطر للإدمان", "highlight": true, "exp": "تندرج هذه العوامل الثلاثة المظللة تحت بند عوامل الخطر الشخصية."}, {"id": 31, "q": "ضمن برامج العلاج والتأهيل لمرضى الإدمان، يتمثل الدعم النفسي والاجتماعي في:", "opts": ["الاقتصار على صرف المسكنات في المراكز الصحية الأولية", "جلسات فردية وجماعية لدعم المدمنين وأسرهم", "فرض عقوبات مالية على أسرة المدمن", "إيقاف المتابعة بعد الخروج من المستشفى مباشرة"], "ans": 1, "topic": "علاج الإدمان وتأهيله", "highlight": true, "exp": "في شريحة برامج العلاج والتأهيل (شريحة 15)، تم تظليل: فردية وجماعية لدعم المدمنين وأسرهم تحت بند الدعم النفسي والاجتماعي."}, {"id": 32, "q": "ما المقصود بتحدي (وصمة العار) في مكافحة الإدمان؟", "opts": ["العزوف عن العلاج بسبب الخوف من الأحكام الاجتماعية", "عدم توفر مراكز متخصصة مثل مستشفى الأمل", "صعوبة كشف الشبكات الإجرامية المهربة للمخدرات", "نقص المعلومات الصحية الصحيحة لدى فئة الشباب"], "ans": 0, "topic": "تحديات مكافحة الإدمان", "highlight": true, "exp": "نُصّ في الشريحة المظللة (شريحة 39): 2. وصمة العار: العزوف عن العلاج بسبب الخوف من الأحكام الاجتماعية."}, {"id": 33, "q": "يؤدي الخوف من الأحكام الاجتماعية تجاه المدمن إلى نتيجة سلبية خطيرة تُعرف بوصمة العار، وهي:", "opts": ["ارتفاع معدلات الإبلاغ المبكر عن الحالات", "زيادة كفاءة برامج التثقيف الصحي في الجامعات", "سرعة التعافي والاندماج في المجتمع", "العزوف عن العلاج وتأخر طلب المساعدة الطبية"], "ans": 3, "topic": "تحديات مكافحة الإدمان", "highlight": true, "exp": "وصمة العار تسبب العزوف عن العلاج بسبب الخوف من الأحكام الاجتماعية."}, {"id": 34, "q": "يُعرَّف التطبيب عن بُعد (Telemedicine) بأنه:", "opts": ["الخط الأول في تقديم الخدمات الصحية داخل الأحياء السكنية", "نظام رقمي يربط بيانات المرضى في جميع المرافق الصحية", "تقديم الاستشارات والعلاج الطبي عبر وسائل الاتصال الرقمية دون الحاجة لزيارة المستشفى", "خدمات طبية عالية التخصص مثل زراعة الأعضاء وعلاج الأورام"], "ans": 2, "topic": "النظام الصحي والخدمات الإلكترونية", "highlight": true, "exp": "نُصّ في الشريحة المظللة (شريحة 31): التطبيب عن بُعد (Telemedicine): تقديم الاستشارات والعلاج الطبي عبر وسائل الاتصال الرقمية دون الحاجة لزيارة المستشفى."}, {"id": 35, "q": "يُعرَّف الملف الصحي الإلكتروني الموحد (Unified Electronic Health Record) بأنه:", "opts": ["بطاقة تمنح الأولوية لكبار السن في صرف الأدوية", "تطبيق لحجز المواعيد وإلغائها في مراكز الرعاية الأولية فقط", "نظام رقمي يربط بيانات المرضى في جميع المرافق الصحية لتسهيل التشخيص والعلاج", "منصة لتسجيل بيانات الممارسين الصحيين واعتمادهم"], "ans": 2, "topic": "النظام الصحي والخدمات الإلكترونية", "highlight": true, "exp": "نُصّ في الشريحة المظللة (شريحة 33): الملف الصحي الإلكتروني الموحد: نظام رقمي يربط بيانات المرضى في جميع المرافق الصحية لتسهيل التشخيص والعلاج."}, {"id": 36, "q": "ما الهدف الأساسي من نظام الملف الصحي الإلكتروني الموحد؟", "opts": ["توصيل الأدوية إلى منازل المستفيدين", "ربط بيانات المرضى في جميع المرافق الصحية لتسهيل التشخيص والعلاج", "تقديم الاستشارات الهاتفية للحالات الطارئة فقط", "إدارة تدفق الحشود في المواسم الدينية"], "ans": 1, "topic": "النظام الصحي والخدمات الإلكترونية", "highlight": true, "exp": "يربط بيانات المرضى في جميع المرافق الصحية في قاعدة بيانات مركزية لتسهيل التشخيص والعلاج ومشاركة المعلومات بين مقدمي الرعاية."}, {"id": 37, "q": "كم يبلغ عدد المكونات الرئيسية للنظام الصحي السعودي كما ورد في نظرة عامة على النظام الصحي؟", "opts": ["خمسة مكونات رئيسية", "مكونان رئيسيان فقط", "ثمانية مكونات رئيسية", "ثلاثة مكونات رئيسية"], "ans": 0, "topic": "النظام الصحي السعودي", "highlight": true, "exp": "أبرز المكونات الرئيسية للنظام الصحي السعودي (عنوان مظلل في شريحة 32) هي 5 مكونات: وزارة الصحة، المؤسسات الصحية التخصصية، القطاع الخاص، برامج التأمين الصحي، والهيئات التنظيمية."}, {"id": 38, "q": "أي من التالية تُعد من المكونات الرئيسية الخمسة للنظام الصحي السعودي؟", "opts": ["مستشفيات الأمل فقط دون مشاركة القطاع الخاص", "وزارة الصحة، المؤسسات الصحية التخصصية، القطاع الخاص، برامج التأمين الصحي، والهيئات التنظيمية", "الهيئات التنظيمية والقطاع الخاص دون إشراف حكومي", "المراكز التجارية، الجمعيات الخيرية، المدارس، الجامعات، والبلديات"], "ans": 1, "topic": "النظام الصحي السعودي", "highlight": true, "exp": "هذه هي المكونات الخمسة المذكورة تحت العنوان المظلل (أبرز المكونات الرئيسية للنظام الصحي السعودي) في شريحة 32."}, {"id": 39, "q": "كم عدد التحديات الرئيسية التي تواجه نظام الرعاية الصحية في المملكة؟", "opts": ["ثلاث تحديات رئيسية", "خمس تحديات رئيسية", "عشر تحديات رئيسية", "ثماني تحديات رئيسية"], "ans": 3, "topic": "تحديات النظام الصحي السعودي", "highlight": true, "exp": "يواجه نظام الرعاية الصحية في المملكة ثمان تحديات رئيسية (مع ملاحظة خضراء: بدون أرقام في شريحة 34)."}, {"id": 40, "q": "أي مما يلي يُعد من التحديات الثمانية التي تواجه نظام الرعاية الصحية في المملكة (دون التركيز على الأرقام الإحصائية)؟", "opts": ["انخفاض عدد السكان وتراجع الطلب على الخدمات الصحية", "عدم وجود أي أمراض مزمنة بين السكان", "فائض كبير في القوى العاملة الوطنية في جميع التخصصات الطبية", "ارتفاع معدل الوفيات والإصابات الناجمة عن الحوادث المرورية وازدواجية تقديم الخدمة الصحية وتمويلها"], "ans": 3, "topic": "تحديات النظام الصحي السعودي", "highlight": true, "exp": "تشمل التحديات (بصيغتها النوعية بدون أرقام كما أُشير في الشريحة 34 و35): الوفيات المبكرة من الأمراض المزمنة، انتشار السكري، النمو المتسارع للسكان، المرونة للاستجابة للطوارئ، ارتفاع وفيات وإصابات الحوادث المرورية، تداخل الأدوار، ازدواجية تقديم الخدمة وتمويلها، وفجوة العرض والطلب في القوى العاملة."}, {"id": 41, "q": "ما دور مراكز الرعاية الصحية الأولية في النظام الصحي كما ورد في الجزء المظلل من الشريحة (37)؟", "opts": ["إدارة التأمين الصحي الإلزامي للمقيمين", "إصدار تراخيص مزاولة المهن الطبية للممارسين", "تقليل الضغط على المستشفيات من خلال تقديم الرعاية الأساسية، والاكتشاف المبكر للأمراض مما يسهم في تحسين نتائج العلاج", "إجراء عمليات زراعة الأعضاء وعلاج الأورام المعقدة"], "ans": 2, "topic": "مراكز الرعاية الصحية الأولية", "highlight": true, "exp": "نُصّ في الجزء المظلل من الشريحة (37): دورها في النظام الصحي: تقليل الضغط على المستشفيات من خلال تقديم الرعاية الأساسية، والاكتشاف المبكر للأمراض مما يسهم في تحسين نتائج العلاج."}, {"id": 42, "q": "كيف تُسهم مراكز الرعاية الصحية الأولية في تحسين نتائج العلاج؟", "opts": ["من خلال الاكتشاف المبكر للأمراض", "من خلال تحويل جميع المرضى مباشرة إلى الخارج", "من خلال إغلاق العيادات الوقائية", "من خلال الاقتصار على صرف الأدوية دون فحص"], "ans": 0, "topic": "مراكز الرعاية الصحية الأولية", "highlight": true, "exp": "الاكتشاف المبكر للأمراض في مراكز الرعاية الصحية الأولية يسهم في تحسين نتائج العلاج."}, {"id": 43, "q": "أي مما يلي يُعد من أهداف المبادرات الصحية المظللة في الشريحة (41)؟", "opts": ["رفع التكاليف المالية على المرضى", "تأجيل الرعاية الصحية إلى مراحل متأخرة", "دعم الاستقلالية والاعتماد على النفس", "زيادة معدلات التنويم الطويل في المستشفيات"], "ans": 2, "topic": "أهداف المبادرات الصحية", "highlight": true, "exp": "تم تظليل البند الخامس في أهداف المبادرات الصحية (شريحة 41): دعم الاستقلالية والاعتماد على النفس."}, {"id": 44, "q": "يُعرَّف الذكاء الاصطناعي (Artificial Intelligence - AI) في الصحة بأنه:", "opts": ["إشراك الأفراد والجمعيات في دعم البرامج والمبادرات الصحية", "استخدام الخوارزميات لتحليل البيانات الطبية وتحسين التشخيص والعلاج", "قدرة النظام الصحي على الاستمرار عبر موارد مستقرة ومتنوعة", "تقديم خدمات تمريضية متخصصة داخل منازل المرضى"], "ans": 1, "topic": "المصطلحات الصحية الحديثة", "highlight": true, "exp": "نُصّ في المصطلح المظلل (شريحة 42): الذكاء الاصطناعي (AI) في الصحة: استخدام الخوارزميات لتحليل البيانات الطبية وتحسين التشخيص والعلاج."}, {"id": 45, "q": "تُعرَّف المشاركة المجتمعية (Community Participation) بأنها:", "opts": ["ربط السجلات الطبية في قاعدة بيانات مركزية", "إشراك الأفراد والجمعيات في دعم البرامج والمبادرات الصحية لتحقيق أهداف الرؤية", "نقل المصابين بالحروق إلى أقرب مركز صحي", "استخدام الخوارزميات لتحليل البيانات الطبية"], "ans": 1, "topic": "المصطلحات الصحية الحديثة", "highlight": true, "exp": "نُصّ في المصطلح المظلل (شريحة 42): المشاركة المجتمعية (Community Participation): إشراك الأفراد والجمعيات في دعم البرامج والمبادرات الصحية لتحقيق أهداف الرؤية."}, {"id": 46, "q": "كيف تُعزز الرعاية الصحية المنزلية الجانب النفسي والعاطفي للمرضى كما ورد في الجزء المظلل من الشريحة (43)؟", "opts": ["من خلال الاقتصار على الاستشارات الهاتفية دون زيارات", "من خلال عزل المرضى في أجنحة خاصة بعيداً عن ذويهم", "تُعزز الشعور بالأمان والدعم العاطفي من خلال بقاء المرضى في بيئتهم الأسرية", "من خلال تقليل تواصل المريض مع أفراد أسرته"], "ans": 2, "topic": "الرعاية الصحية المنزلية", "highlight": true, "exp": "نُصّ في الشريحة المظللة (شريحة 43): تُعزز الرعاية الصحية المنزلية الشعور بالأمان والدعم العاطفي من خلال بقاء المرضى في بيئتهم الأسرية."}, {"id": 47, "q": "من خدمات الرعاية التمريضية المنزلية المظللة في الشريحة (44) تحت بند تقديم خدمات تمريضية متخصصة:", "opts": ["تصوير الأشعة المقطعية والرنين المغناطيسي", "صرف الأدوية المخدرة دون وصفة طبية", "تغيير الضمادات، تركيب القسطرة، وإعطاء الحقن الوريدية", "إجراء العمليات الجراحية الكبرى في المنزل"], "ans": 2, "topic": "الرعاية التمريضية المنزلية", "highlight": true, "exp": "نُصّ في الشريحة المظللة (شريحة 44): تقديم خدمات تمريضية متخصصة: مثل تغيير الضمادات، تركيب القسطرة، وإعطاء الحقن الوريدية."}, {"id": 48, "q": "أي مثال من أمثلة الرعاية التمريضية المنزلية تم تظليله في الشريحة (49)؟", "opts": ["العناية بمرضى السرطان في المراحل المتقدمة عبر إدارة الألم", "متابعة حالة مريض مصاب بقرحة الفراش من خلال تنظيف الجرح وتغيير الضمادات يومياً", "تقديم الرعاية التمريضية لمرضى السكري بضبط الجرعات الدوائية", "قياس ضغط الدم ومعدل التنفس أسبوعياً"], "ans": 1, "topic": "الرعاية التمريضية المنزلية", "highlight": true, "exp": "تم تظليل المثال الأول في الشريحة (49): متابعة حالة مريض مصاب بقرحة الفراش من خلال تنظيف الجرح وتغيير الضمادات يومياً."}, {"id": 49, "q": "ما البرامج المظللة ضمن خدمات التأهيل الشامل في الشريحة (46)؟", "opts": ["دورات تدريبية في المحاسبة الإدارية", "برامج تعليمية وتأهيلية لمقدمي الرعاية المنزلية لتحسين مهاراتهم في التعامل مع المرضى ذوي الاحتياجات الخاصة", "برامج لبناء المستشفيات الخاصة", "برامج ترفيهية للممارسين الصحيين في المستشفيات"], "ans": 1, "topic": "خدمات التأهيل الشامل", "highlight": true, "exp": "تم تظليل البند الثالث في شريحة (46): برامج تعليمية وتأهيلية لمقدمي الرعاية المنزلية لتحسين مهاراتهم في التعامل مع المرضى ذوي الاحتياجات الخاصة."}, {"id": 50, "q": "ما الفئة المستفيدة من (بطاقة أولوية) في الخدمات الصحية الإلكترونية والمظللة في الشريحة (47)؟", "opts": ["الطلاب الجامعيون في التخصصات الصحية", "المسافرون بغرض السياحة فقط", "الممارسون الصحيون في القطاع الخاص فقط", "كبار السن وأصحاب الأمراض المزمنة وذوو الاحتياجات الخاصة"], "ans": 3, "topic": "الخدمات الصحية الإلكترونية", "highlight": true, "exp": "نُصّ في الشريحة المظللة (شريحة 47): رعاية المسنين (بطاقة أولوية): تُوفر بطاقة 'أولوية' لخدمة كبار السن وأصحاب الأمراض المزمنة وذوي الاحتياجات الخاصة، حيث تتيح لهم الأولوية في تقديم الخدمات الصحية."}, {"id": 51, "q": "تُعد مبادرة (بطاقة أولوية) جزءاً من جهود المملكة في:", "opts": ["تقديم التأمين الصحي للمقيمين", "إلغاء المواعيد الإلكترونية في المستشفيات", "خصخصة جميع مراكز الرعاية الأولية", "دعم الفئات الأكثر احتياجاً وإتاحة الأولوية لهم في تقديم الخدمات الصحية"], "ans": 3, "topic": "الخدمات الصحية الإلكترونية", "highlight": true, "exp": "تُعد هذه المبادرة جزءاً من جهود المملكة لدعم الفئات الأكثر احتياجاً."}, {"id": 52, "q": "وفقاً للشريحة المظللة (48) حول الصحة المجتمعية ورؤية المملكة 2030، كيف يمكن تجاوز التحديات الصحية وتعزيز جودة الحياة للجميع؟", "opts": ["من خلال التركيز على العلاج داخل المستشفيات فقط", "من خلال اعتماد القطاع الحكومي على نفسه دون إشراك المجتمع", "من خلال إلغاء الشراكات مع القطاع الخاص", "من خلال التعاون بين الجهات الحكومية والخاصة والمجتمع"], "ans": 3, "topic": "الصحة المجتمعية ورؤية 2030", "highlight": true, "exp": "نُصّ في الشريحة المظللة (شريحة 48): ومن خلال التعاون بين الجهات الحكومية والخاصة والمجتمع، يمكن تجاوز التحديات الصحية وتعزيز جودة الحياة للجميع."}, {"id": 53, "q": "تُعد خدمة (العيادات الافتراضية) المظللة في الشريحة (50) حلاً مثالياً لـ:", "opts": ["المرضى الذين يعانون من صعوبة التنقل", "الحالات الجراحية الطارئة التي تتطلب تدخلاً فورياً", "حالات الكسور المضاعفة والحروق الشديدة", "المرضى الذين يحتاجون إلى نقل دم عاجل"], "ans": 0, "topic": "الخدمات الصحية الإلكترونية", "highlight": true, "exp": "نُصّ في الشريحة المظللة (شريحة 50): تُعتبر هذه الخدمة (العيادات الافتراضية) حلاً مثالياً للمرضى الذين يعانون من صعوبة التنقل."}, {"id": 54, "q": "ما الخطوة الأولى في التعامل مع ضربات الشمس كما ورد في الجزء المظلل من الشريحة (52)؟", "opts": ["تغطية المصاب ببطانية ثقيلة لمنع التعرق", "طلب الخدمة الإسعافية", "إعطاء المصاب مشروبات ساخنة فوراً", "ترك المصاب في مكان الحادث دون تبريد"], "ans": 1, "topic": "الإسعافات الأولية (ضربة الشمس)", "highlight": true, "exp": "نُصّ في الشريحة المظللة (شريحة 52): كيف نتعامل مع ضربات الشمس: 1. طلب الخدمة الإسعافية 2. إبعاد المريض عن الجو الحار ومحاولة تبريده بالماء الفاتر حتى يتم نقله إلى منشأة صحية قادرة على علاجه."}, {"id": 55, "q": "ما الماء المناسب لتبريد مريض ضربة الشمس بعد إبعاده عن الجو الحار وفق الشريحة المظللة (52)؟", "opts": ["الماء المثلج جداً مباشرة على الرأس", "الماء الفاتر", "الماء المغلي", "عدم استخدام الماء نهائياً"], "ans": 1, "topic": "الإسعافات الأولية (ضربة الشمس)", "highlight": true, "exp": "إبعاد المريض عن الجو الحار ومحاولة تبريده بالماء الفاتر حتى يتم نقله إلى منشأة صحية قادرة على علاجه."}, {"id": 56, "q": "متى تتوقف عن الإنعاش القلبي الرئوي (CPR) وفق الشريحة (53)؟", "opts": ["بمجرد طلب الإسعاف وقبل وصول الفريق الطبي والمصاب لا يتنفس", "تولي متدرب آخر مهمة الإنعاش، أو أُرهقت ولم يعد باستطاعتك المواصلة، أو أصبح الموقع فجأة غير آمن، أو عاد تنفس المصاب", "عند شعور المسعف بالملل رغم أمان الموقع", "بعد مرور دقيقة واحدة فقط من بدء الضغطات الصدرية"], "ans": 1, "topic": "الإسعافات الأولية (الإنعاش القلبي الرئوي)", "highlight": true, "exp": "تم تظليل كلمة (عن) في عنوان (متى تتوقف عن الإنعاش القلبي الرئوي) في شريحة 53، والحالات الأربع هي: تولي متدرب آخر المهمة، الإرهاق وعدم الاستطاعة، عدم أمان الموقع فجأة، أو عودة تنفس المصاب."}, {"id": 57, "q": "كيف يمكن تعزيز نمط الحياة الصحي ضمن محور (تمكين حياة عامرة وصحية) كما ورد في الجزء المظلل من الشريحة (58)؟", "opts": ["عبر بناء الحدائق والمسارات الرياضية", "عبر زيادة عدد المستشفيات الجراحية فقط", "عبر منع إقامة المهرجانات التوعوية", "عبر تقليص المساحات الخضراء في المدن"], "ans": 0, "topic": "المشاركة المجتمعية ورؤية 2030", "highlight": true, "exp": "نُصّ في الشريحة المظللة (شريحة 58): تعزيز نمط الحياة الصحي عبر بناء الحدائق والمسارات الرياضية."}, {"id": 58, "q": "في إطار دور الصحة العامة في تحقيق أهداف الرؤية 2030 (محور وطن طموح)، يتمثل التكامل بين القطاعات المظلل في الشريحة (59) في:", "opts": ["فصل القطاع الصحي تماماً عن المؤسسات التعليمية", "التعاون بين الصحة والتعليم لتطوير مناهج صحية متقدمة", "إلغاء التثقيف الصحي من المناهج الدراسية", "اقتصار التخطيط الاستراتيجي على الجانب المالي فقط"], "ans": 1, "topic": "دور الصحة العامة ورؤية 2030", "highlight": true, "exp": "نُصّ في الشريحة المظللة (شريحة 59): التكامل بين القطاعات: التعاون بين الصحة والتعليم لتطوير مناهج صحية متقدمة."}, {"id": 59, "q": "تُصنَّف قوانين مكافحة التدخين وقوانين الصحة العامة ضمن استراتيجيات مكافحة الأمراض غير المعدية تحت بند:", "opts": ["إدارة تدفق الحشود في المشاعر المقدسة", "تطوير البنية التحتية للمستشفيات التخصصية", "التطبيب عن بُعد والعيادات الافتراضية", "سن التشريعات التي تعمل على خفض عوامل الخطر"], "ans": 3, "topic": "التحديات الصحية (الأمراض غير المعدية)", "highlight": true, "exp": "سن التشريعات التي تعمل على خفض عوامل الخطر تشمل قوانين توسيم الأغذية والمشروبات والإعلان عن الوجبات السريعة وقوانين مكافحة التدخين وقوانين الصحة العامة."}, {"id": 60, "q": "أي مما يلي يُعد مثالاً على وسائل التطبيب عن بُعد المظللة في مكافحة الجوائح؟", "opts": ["بناء الحدائق والمسارات الرياضية", "توزيع المياه الباردة ونقاط الرش", "تركيب القسطرة وإعطاء الحقن الوريدية", "العيادات الافتراضية والطب الاتصالي"], "ans": 3, "topic": "مكافحة الجوائح", "highlight": true, "exp": "العيادات الافتراضية والطب الاتصالي مظللة في شريحة الاستراتيجيات والسياسات لمكافحة الجوائح."}, {"id": 61, "q": "تُعد زيادة حالات ضربات الشمس والجفاف في موسم الحج نتيجة مباشرة لـ:", "opts": ["انتقال الفيروسات التنفسية", "نقص الكوادر التمريضية", "الأمراض المزمنة مثل السكري", "الإجهاد الحراري وارتفاع درجات الحرارة"], "ans": 3, "topic": "التحديات الصحية في الحج والعمرة", "highlight": true, "exp": "الإجهاد الحراري (مظلل): ارتفاع درجات الحرارة وزيادة حالات ضربات الشمس والجفاف."}, {"id": 62, "q": "أي إجراء مما يلي يُطبَّق قبل سفر الحجاج للحد من انتشار الأمراض المعدية؟", "opts": ["تقديم جلسات علاج سلوكي معرفي", "تقديم لقاحات إجبارية قبل السفر", "إصدار بطاقة أولوية لكبار السن", "تطبيق العيادات الافتراضية"], "ans": 1, "topic": "التحديات الصحية في الحج والعمرة", "highlight": true, "exp": "الحلول المظللة للأمراض المعدية: تقديم لقاحات إجبارية قبل السفر، وتوفير فحوصات صحية عند المنافذ الجوية والبرية."}, {"id": 63, "q": "تسهم التقنيات الحديثة في إدارة الحشود خلال الحج في:", "opts": ["رفع درجات الحرارة في منطقة الجمرات", "إدارة تدفق الحشود وتقليل خطر التدافع وحوادث السقوط", "زيادة الاكتظاظ في صحن الطواف", "إلغاء انتشار فرق الطوارئ الطبية"], "ans": 1, "topic": "التحديات الصحية في الحج والعمرة", "highlight": true, "exp": "إدارة تدفق الحشود باستخدام تقنيات حديثة هو الحل المظلل لمواجهة تحدي الحشود والإصابات."}, {"id": 64, "q": "يتحقق التنسيق المسبق مع بعثات الحجاج في إطار إدارة الطوارئ من خلال:", "opts": ["الاقتصار على التوعية الإعلامية", "التعاون مع جهات دولية", "تأجيل التخطيط إلى بداية يوم عرفة", "الاعتماد على القطاع الخاص المحلي فقط"], "ans": 1, "topic": "التحديات الصحية في الحج والعمرة", "highlight": true, "exp": "التعاون مع جهات دولية للتنسيق المسبق مع بعثات الحجاج (بند مظلل في شريحة التخطيط المسبق وإدارة الطوارئ)."}, {"id": 65, "q": "وفق المفهوم الإيجابي للصحة النفسية، فإن الفرد المتمتع بالصحة النفسية يكون:", "opts": ["متأثراً بهوى الجماعة في كل سلوكياته", "منعزلاً عن محيطه الاجتماعي لتجنب الضغوط", "راضياً عن ذاته ومحققاً للتوافق الاجتماعي والانفعالي", "خالياً من المرض الجسدي فقط دون النظر لانفعالاته"], "ans": 2, "topic": "الصحة النفسية المجتمعية", "highlight": true, "exp": "المفهوم الإيجابي للصحة النفسية: حالة من الرضا عن الذات والتوافق الاجتماعي والانفعالي."}, {"id": 66, "q": "يتسم المفهوم الإيجابي للصحة النفسية بأن الحالة النفسية للفرد تتصف بـ:", "opts": ["الثبات النسبي وتقبل الذات والاتزان الانفعالي", "التغير اللحظي الحاد في المزاج", "الجمود المطلق وعدم التأثر بأي حدث", "عدم القدرة على التوافق الشخصي"], "ans": 0, "topic": "الصحة النفسية المجتمعية", "highlight": true, "exp": "الحالة النفسية التي تتسم بالثبات النسبي والتي يكون فيها الفرد راضياً عن نفسه ومتقبلاً لذاته (يحقق التوافق الشخصي والاجتماعي والاتزان الانفعالي)."}, {"id": 67, "q": "يقتصر المفهوم السلبي للصحة النفسية على:", "opts": ["تنمية المواهب والإبداعات الفردية", "تحقيق السعادة والرضا عن الذات", "غياب أعراض الاضطرابات العقلية أو النفسية", "التكامل بين الجوانب الجسدية والروحية"], "ans": 2, "topic": "الصحة النفسية المجتمعية", "highlight": true, "exp": "المفهوم السلبي للصحة النفسية: غياب أعراض الاضطرابات العقلية أو النفسية."}, {"id": 68, "q": "في المعيار الإسلامي للصحة النفسية، يُعد فعل المحرمات أو المكروهات:", "opts": ["سلوكاً مثالياً يوافق الفطرة", "سلوكاً سوياً إذا قبله المجتمع", "سلوكاً منحرفاً فيه تعدٍ على حدود الله", "سلوكاً محايداً لا علاقة له بالصحة النفسية"], "ans": 2, "topic": "معايير السواء في المنظور الإسلامي", "highlight": true, "exp": "أما السلوك المنحرف فهو الذي فيه تعدٍ على حدود الله بفعل المحرمات أو المكروهات."}, {"id": 69, "q": "في المعيار الإسلامي، يُعد حسن الفعل أو قبحه مرهوناً بـ:", "opts": ["حكم الله فيه لا بهوى الفرد أو رضا الجماعة", "هوى الفرد وميوله الشخصية", "المنوال الإحصائي لسلوك السكان", "رضا الجماعة وأعراف المجتمع السائدة"], "ans": 0, "topic": "معايير السواء في المنظور الإسلامي", "highlight": true, "exp": "جعل حسن الفعل أو قبحه مرهونين بحكم الله فيه لا بهوى الفرد أو رضا الجماعة."}, {"id": 70, "q": "تتميز قواعد السلوك في المعيار الإسلامي بأنها لا تختلف باختلاف:", "opts": ["الزمان أو المكان", "الحلال والحرام", "الأحكام الشرعية", "الواجب والمحرم"], "ans": 0, "topic": "معايير السواء في المنظور الإسلامي", "highlight": true, "exp": "تقديمه قواعد للسلوك ثابتة لا تختلف باختلاف الزمان أو المكان."}, {"id": 71, "q": "خلّص المعيار الإسلامي المعايير الذاتية والاجتماعية والإحصائية من:", "opts": ["التوافق النفسي والاجتماعي", "الضوابط الشرعية الثابتة", "التحيز والفساد والمرض التي قد تصيب الفرد أو الجماعة", "العمل بالقواعد الموضوعية"], "ans": 2, "topic": "معايير السواء في المنظور الإسلامي", "highlight": true, "exp": "جمع مميزات المعايير الذاتية والاجتماعية والإحصائية وخلصها من التحيز والفساد والمرض التي قد تصيب الفرد أو الجماعة."}, {"id": 72, "q": "يهتم المنهج الوقائي في الصحة النفسية بتوعية الوالدين في كيفية التعامل مع الأبناء مع:", "opts": ["الاعتماد على العلاج النفسي الدوائي فقط", "عدم إغفال دور مؤسسات التنشئة الأخرى في المجتمع", "إلغاء دور المدرسة والمسجد تماماً", "التركيز على مرحلة الشيخوخة"], "ans": 1, "topic": "مناهج الصحة النفسية", "highlight": true, "exp": "يهتم بتوعية الوالدين في كيفية التعامل مع الأبناء، مع عدم إغفال دور مؤسسات التنشئة الأخرى في المجتمع."}, {"id": 73, "q": "تركيز المنهج الوقائي على مرحلة الطفولة يعود إلى:", "opts": ["كونها المرحلة الوحيدة التي تظهر فيها الأمراض", "سهولة تقديم العلاج الجراحي للأطفال", "أهميتها في تحقيق النمو السليم", "عدم وجود مؤسسات تنشئة اجتماعية فيها"], "ans": 2, "topic": "مناهج الصحة النفسية", "highlight": true, "exp": "يركز على مرحلة الطفولة لأهميتها في تحقيق النمو السليم."}, {"id": 74, "q": "يُعرَّف الإدمان بأنه حالة مرضية تتمثل في الاعتماد الجسدي أو النفسي على مادة معينة وتؤثر على:", "opts": ["التوافق الاجتماعي الإيجابي", "القدرة على استخدام التطبيقات الذكية", "سلوك الفرد وقدرته على التوقف", "سرعة شفاء الجروح السطحية فقط"], "ans": 2, "topic": "التعاطي والإدمان", "highlight": true, "exp": "الإدمان هو حالة مرضية تُعرف بالاعتماد الجسدي أو النفسي على مادة معينة، تؤثر على سلوك الفرد وقدرته على التوقف."}, {"id": 75, "q": "تُعد الأعراض الانسحابية أعراضاً .......... تظهر عند التوقف عن تعاطي مادة مسببة للإدمان:", "opts": ["جسدية ونفسية", "مالية واقتصادية فقط", "اجتماعية وثقافية فقط", "تشريعية وقانونية"], "ans": 0, "topic": "التعاطي والإدمان", "highlight": true, "exp": "الأعراض الانسحابية: أعراض جسدية ونفسية تظهر عند التوقف عن تعاطي مادة مسببة للإدمان مثل القلق، الاكتئاب، والألم الجسدي."}, {"id": 76, "q": "يهدف العلاج السلوكي المعرفي (CBT) في علاج الإدمان إلى:", "opts": ["زيادة إفراز الدوبامين في الدماغ", "تعديل أنماط التفكير والسلوك المرتبطة بالإدمان", "تقديم اللقاحات الإجبارية قبل السفر", "ربط السجلات الطبية للمرضى"], "ans": 1, "topic": "التعاطي والإدمان", "highlight": true, "exp": "العلاج السلوكي المعرفي (CBT): أسلوب علاجي يهدف إلى تعديل أنماط التفكير والسلوك المرتبطة بالإدمان."}, {"id": 77, "q": "ضعف السيطرة الذاتية وضعف مهارات مواجهة التوتر والوراثة تُعد من عوامل الخطر للإدمان ضمن الفئة:", "opts": ["الثقافية", "التنظيمية", "البيئية", "الشخصية"], "ans": 3, "topic": "عوامل الخطر للإدمان", "highlight": true, "exp": "الشخصية: الوراثة، ضعف السيطرة الذاتية، ضعف مهارات مواجهة التوتر."}, {"id": 78, "q": "تُقدَّم جلسات الدعم النفسي والاجتماعي للمدمنين وأسرهم في برامج العلاج والتأهيل على هيئة:", "opts": ["جلسات افتراضية للجمهور العام فقط", "جلسات فردية وجماعية", "فحوصات مخبرية عند المنافذ الحدودية", "محاضرات إعلامية عبر التلفزيون فقط"], "ans": 1, "topic": "علاج الإدمان وتأهيله", "highlight": true, "exp": "الدعم النفسي والاجتماعي: جلسات فردية وجماعية لدعم المدمنين وأسرهم."}, {"id": 79, "q": "أي تحدٍ من تحديات مكافحة الإدمان يؤدي إلى عزوف المدمن عن العلاج خوفاً من نظرة المجتمع؟", "opts": ["نقص الكوادر الطبية", "تطور أساليب التهريب", "ضعف التوعية الصحية", "وصمة العار"], "ans": 3, "topic": "تحديات مكافحة الإدمان", "highlight": true, "exp": "2. وصمة العار: العزوف عن العلاج بسبب الخوف من الأحكام الاجتماعية."}, {"id": 80, "q": "تتيح خدمة التطبيب عن بُعد (Telemedicine) للمرضى الحصول على الاستشارات والعلاج الطبي عبر:", "opts": ["وسائل الاتصال الرقمية دون الحاجة لزيارة المستشفى", "زيارة الصيدليات التجارية دون استشارة طبيب", "البريد الورقي التقليدي فقط", "المراجعة الحضورية الإلزامية في المستشفيات التخصصية"], "ans": 0, "topic": "النظام الصحي والخدمات الإلكترونية", "highlight": true, "exp": "التطبيب عن بُعد: تقديم الاستشارات والعلاج الطبي عبر وسائل الاتصال الرقمية دون الحاجة لزيارة المستشفى."}, {"id": 81, "q": "يُسهم الملف الصحي الإلكتروني الموحد في تحسين جودة الخدمة الصحية من خلال:", "opts": ["حصر بيانات المريض في مستشفى واحد ومنع مشاركتها", "ربط بيانات المرضى في جميع المرافق الصحية لتسهيل التشخيص والعلاج", "تقديم التأمين الصحي للمقيمين", "إلغاء الفحوصات المخبرية والتشخيصية"], "ans": 1, "topic": "النظام الصحي والخدمات الإلكترونية", "highlight": true, "exp": "الملف الصحي الإلكتروني الموحد: نظام رقمي يربط بيانات المرضى في جميع المرافق الصحية لتسهيل التشخيص والعلاج."}, {"id": 82, "q": "يتمثل دور مراكز الرعاية الصحية الأولية في تخفيف العبء عن المستشفيات في:", "opts": ["تحويل جميع المراجعين إلى أقسام الطوارئ", "إيقاف برامج التطعيمات الأساسية", "إجراء العمليات الجراحية الدقيقة في العيادات الأولية", "تقليل الضغط على المستشفيات من خلال تقديم الرعاية الأساسية"], "ans": 3, "topic": "مراكز الرعاية الصحية الأولية", "highlight": true, "exp": "تقليل الضغط على المستشفيات: من خلال تقديم الرعاية الأساسية."}, {"id": 83, "q": "من أهداف المبادرات الصحية المظللة لتعزيز قدرة الفرد على إدارة شؤونه الصحية:", "opts": ["زيادة الاعتماد الدائم على المستشفيات", "تقليل التوعية الصحية في المجتمع", "دعم الاستقلالية والاعتماد على النفس", "رفع الأعباء الاقتصادية على الأسر"], "ans": 2, "topic": "أهداف المبادرات الصحية", "highlight": true, "exp": "دعم الاستقلالية والاعتماد على النفس."}, {"id": 84, "q": "تعتمد تقنية الذكاء الاصطناعي (AI) في المجال الصحي على:", "opts": ["تقديم خدمات التمريض المنزلي يدوياً", "بناء المسارات الرياضية في الأحياء", "إلغاء دور الأطباء في اتخاذ القرارات العلاجية", "استخدام الخوارزميات لتحليل البيانات الطبية وتحسين التشخيص والعلاج"], "ans": 3, "topic": "المصطلحات الصحية الحديثة", "highlight": true, "exp": "الذكاء الاصطناعي في الصحة: استخدام الخوارزميات لتحليل البيانات الطبية وتحسين التشخيص والعلاج."}, {"id": 85, "q": "تشمل المشاركة المجتمعية (Community Participation) إشراك:", "opts": ["المستشفيات التخصصية دون مراكز الرعاية الأولية", "الجهات الحكومية فقط دون إشراك المجتمع", "الشركات الأجنبية خارج المملكة فقط", "الأفراد والجمعيات في دعم البرامج والمبادرات الصحية لتحقيق أهداف الرؤية"], "ans": 3, "topic": "المصطلحات الصحية الحديثة", "highlight": true, "exp": "المشاركة المجتمعية: إشراك الأفراد والجمعيات في دعم البرامج والمبادرات الصحية لتحقيق أهداف الرؤية."}, {"id": 86, "q": "تُسهم الرعاية الصحية المنزلية في تعزيز الجانب النفسي للمريض من خلال:", "opts": ["إبعاد المريض عن أسرته لفترات طويلة", "بقاء المرضى في بيئتهم الأسرية مما يعزز الشعور بالأمان والدعم العاطفي", "نقل المريض يومياً إلى المستشفى", "إلغاء الزيارات التمريضية الدورية"], "ans": 1, "topic": "الرعاية الصحية المنزلية", "highlight": true, "exp": "تُعزز الرعاية الصحية المنزلية الشعور بالأمان والدعم العاطفي من خلال بقاء المرضى في بيئتهم الأسرية."}, {"id": 87, "q": "يُعد تغيير الضمادات وتركيب القسطرة وإعطاء الحقن الوريدية في المنزل من:", "opts": ["إجراءات مسح موقع الحادث", "تقديم خدمات تمريضية متخصصة ضمن الرعاية التمريضية المنزلية", "خدمات التطبيب عن بُعد عبر العيادات الافتراضية", "خدمات التأمين الصحي الإلزامي"], "ans": 1, "topic": "الرعاية التمريضية المنزلية", "highlight": true, "exp": "تقديم خدمات تمريضية متخصصة: مثل تغيير الضمادات، تركيب القسطرة، وإعطاء الحقن الوريدية."}, {"id": 88, "q": "كيف تتم متابعة حالة مريض مصاب بقرحة الفراش في الرعاية التمريضية المنزلية؟", "opts": ["من خلال تبريده بالماء الفاتر", "من خلال تنظيف الجرح وتغيير الضمادات يومياً", "من خلال الاستشارات الهاتفية فقط دون فحص الجرح", "من خلال إعطائه قطعة من الحلوى بالفم"], "ans": 1, "topic": "الرعاية التمريضية المنزلية", "highlight": true, "exp": "متابعة حالة مريض مصاب بقرحة الفراش من خلال تنظيف الجرح وتغيير الضمادات يومياً."}, {"id": 89, "q": "تستهدف البرامج التعليمية والتأهيلية في خدمات التأهيل الشامل (المظللة) تحسين مهارات:", "opts": ["المسعفين في حوادث الحروق", "مدربي اللياقة البدنية في الأندية", "مفتشي الجمارك في المنافذ البرية", "مقدمي الرعاية المنزلية في التعامل مع المرضى ذوي الاحتياجات الخاصة"], "ans": 3, "topic": "خدمات التأهيل الشامل", "highlight": true, "exp": "برامج تعليمية وتأهيلية لمقدمي الرعاية المنزلية لتحسين مهاراتهم في التعامل مع المرضى ذوي الاحتياجات الخاصة."}, {"id": 90, "q": "تتيح بطاقة (أولوية) لكبار السن وأصحاب الأمراض المزمنة وذوي الاحتياجات الخاصة:", "opts": ["الإعفاء من جميع الفحوصات الطبية", "العلاج خارج المملكة فقط", "الأولوية في تقديم الخدمات الصحية", "الحصول على الاستشارات عبر تطبيق أناة"], "ans": 2, "topic": "الخدمات الصحية الإلكترونية", "highlight": true, "exp": "تُوفر بطاقة 'أولوية' لخدمة كبار السن وأصحاب الأمراض المزمنة وذوي الاحتياجات الخاصة، حيث تتيح لهم الأولوية في تقديم الخدمات الصحية."}, {"id": 91, "q": "يتحقق تجاوز التحديات الصحية وتعزيز جودة الحياة للجميع في رؤية المملكة 2030 من خلال:", "opts": ["عمل كل جهة بمعزل عن الأخرى", "الاعتماد على القطاع الخاص وحده", "إيقاف البرامج الوقائية", "التعاون بين الجهات الحكومية والخاصة والمجتمع"], "ans": 3, "topic": "الصحة المجتمعية ورؤية 2030", "highlight": true, "exp": "ومن خلال التعاون بين الجهات الحكومية والخاصة والمجتمع، يمكن تجاوز التحديات الصحية وتعزيز جودة الحياة للجميع."}, {"id": 92, "q": "تتيح العيادات الافتراضية للمستخدمين التواصل مع الأطباء:", "opts": ["بشكل حضوري إلزامي في المستشفيات التخصصية", "لصرف الأدوية المخدرة", "عن بُعد دون الحاجة إلى زيارة المستشفى", "عن طريق البريد الإلكتروني فقط بعد أسبوع"], "ans": 2, "topic": "الخدمات الصحية الإلكترونية", "highlight": true, "exp": "تقدم العيادات الافتراضية استشارات طبية عن بُعد، ما يتيح للمستخدمين التواصل مع الأطباء دون الحاجة إلى زيارة المستشفى."}, {"id": 93, "q": "عند التعامل مع مصاب بضربة شمس، بعد طلب الخدمة الإسعافية وإبعاد المريض عن الجو الحار، يجب:", "opts": ["محاولة تبريده بالماء الفاتر حتى يتم نقله إلى منشأة صحية قادرة على علاجه", "تغطيته بملابس صوفية ثقيلة", "إعطاؤه أدوية خافضة للحرارة عن طريق الفم وهو فاقد للوعي", "تركه في الشمس حتى وصول سيارة الإسعاف"], "ans": 0, "topic": "الإسعافات الأولية (ضربة الشمس)", "highlight": true, "exp": "إبعاد المريض عن الجو الحار ومحاولة تبريده بالماء الفاتر حتى يتم نقله إلى منشأة صحية قادرة على علاجه."}, {"id": 94, "q": "بناء الحدائق والمسارات الرياضية في المدن يُعد وسيلة لـ:", "opts": ["زيادة الاعتماد على السيارات في التنقل", "منع إقامة المهرجانات التوعوية", "تقليل عدد مراكز الرعاية الصحية الأولية", "تعزيز نمط الحياة الصحي ضمن تمكين حياة عامرة وصحية في الرؤية"], "ans": 3, "topic": "المشاركة المجتمعية ورؤية 2030", "highlight": true, "exp": "تعزيز نمط الحياة الصحي عبر بناء الحدائق والمسارات الرياضية."}, {"id": 95, "q": "تتعاون وزارتا الصحة والتعليم في إطار التكامل بين القطاعات ضمن رؤية 2030 من أجل:", "opts": ["تطوير مناهج صحية متقدمة", "إلغاء برامج التوعية الصحية", "استبدال التعليم العام بالتدريب الطبي", "إغلاق العيادات المدرسية"], "ans": 0, "topic": "دور الصحة العامة ورؤية 2030", "highlight": true, "exp": "التكامل بين القطاعات: التعاون بين الصحة والتعليم لتطوير مناهج صحية متقدمة."}, {"id": 96, "q": "ما التطبيقان الإلكترونيان اللذان استُخدما لتقييم الحالات المشتبهة ومتابعة الحالات المؤكدة أثناء الجائحة؟", "opts": ["أبشر وناجز", "تطمن وموعد", "مدرستي وتوكلنا خدمات", "بلدي وسلامة"], "ans": 1, "topic": "مكافحة الجوائح", "highlight": false, "exp": "تطبيق (تطمن) و(موعد) استُخدما لتقييم الحالات المشتبهة ومتابعة الحالات المؤكدة، إلى جانب تطبيقات (صحة) و(تباعد) و(توكلنا) و(تأكد)."}, {"id": 97, "q": "كم يبلغ عدد عوامل الخطر الرئيسية المرتبطة ببيئتنا اليومية والمسببة للأمراض غير المعدية؟", "opts": ["خمسة عوامل خطر رئيسية", "ثلاثة عوامل خطر فقط", "عشرة عوامل خطر رئيسية", "سبعة عوامل خطر رئيسية"], "ans": 0, "topic": "التحديات الصحية (الأمراض غير المعدية)", "highlight": false, "exp": "يوجد خمسة عوامل خطر رئيسية: تعاطي التبغ، اتباع نظام غذائي غير صحي، تعاطي الكحول، قلة النشاط البدني، وتلوث الهواء."}, {"id": 98, "q": "تُعرَّف الجائحة بأنها:", "opts": ["تفشي مرض ينتشر في العديد من البلدان ويصيب عدداً كبيراً من الناس", "حالة طارئة ناتجة عن الحوادث المرورية في موسم معين", "مرض مزمن غير معدٍ يصيب كبار السن فقط في منطقة محددة", "اضطراب نفسي مؤقت يصيب الأفراد نتيجة ضغوط العمل"], "ans": 0, "topic": "مكافحة الجوائح", "highlight": false, "exp": "الجائحة هي تفشي مرض ينتشر في العديد من البلدان ويصيب عدداً كبيراً من الناس وتحدث غالباً بسبب الفيروسات."}, {"id": 99, "q": "من أمثلة الأمراض المعدية التي تشكل تحدياً في مواسم الحج والعمرة نتيجة الاكتظاظ:", "opts": ["الإجهاد الحراري وضربات الشمس", "السكري وارتفاع ضغط الدم وأمراض القلب المزمنة", "قرحة الفراش والكسور الناتجة عن السقوط", "الإنفلونزا الموسمية، فيروس كورونا (COVID-19)، والحمى النزفية الفيروسية"], "ans": 3, "topic": "التحديات الصحية في الحج والعمرة", "highlight": false, "exp": "تنتقل أمراض معدية مثل الإنفلونزا الموسمية وكورونا والحمى النزفية الفيروسية ويزيد الاكتظاظ من سرعة انتشار العدوى."}, {"id": 100, "q": "أي لقاح يُعد مثالاً ناجحاً للتعاون الدولي للمملكة مع الدول لإجراء فحوصات وتطعيمات قبل السفر؟", "opts": ["لقاح التهاب الكبد الوبائي (أ)", "لقاح الملاريا الموسمي", "لقاح شلل الأطفال الفموي فقط", "لقاح الحمى الصفراء"], "ans": 3, "topic": "التحديات الصحية في الحج والعمرة", "highlight": false, "exp": "تقدم المملكة بالتعاون مع الدول لقاحات ضرورية قبل السفر مثل لقاح الحمى الصفراء للحد من انتشار الأمراض القادمة من مناطق موبوءة."}];
+  const LETTERS = ["أ", "ب", "ج", "د"];
+  let userAnswers = {};
+  let soundEnabled = true;
+  let viewMode = "list";
+  let singleIndex = 0;
+
+  /* ============================================================
+     1. محرك المؤثرات الصوتية التفاعلية (Web Audio API Synthesizer)
+     ============================================================ */
+  let audioCtx = null;
+  let lastHoverTime = 0;
+
+  function initAudio() {
+    if (!audioCtx) {
+      const AudioContext = window.AudioContext || window.webkitAudioContext;
+      if (AudioContext) audioCtx = new AudioContext();
+    }
+    if (audioCtx && audioCtx.state === "suspended") {
+      audioCtx.resume();
+    }
+  }
+
+  function playHoverSound() {
+    if (!soundEnabled) return;
+    const now = Date.now();
+    if (now - lastHoverTime < 55) return; // منع التداخل السريع
+    lastHoverTime = now;
+
+    initAudio();
+    if (!audioCtx) return;
+
+    const osc = audioCtx.createOscillator();
+    const gain = audioCtx.createGain();
+    osc.type = "sine";
+    osc.frequency.setValueAtTime(520, audioCtx.currentTime);
+    osc.frequency.exponentialRampToValueAtTime(760, audioCtx.currentTime + 0.045);
+
+    gain.gain.setValueAtTime(0.035, audioCtx.currentTime);
+    gain.gain.exponentialRampToValueAtTime(0.001, audioCtx.currentTime + 0.045);
+
+    osc.connect(gain);
+    gain.connect(audioCtx.destination);
+    osc.start();
+    osc.stop(audioCtx.currentTime + 0.05);
+  }
+
+  function playClickSound() {
+    if (!soundEnabled) return;
+    initAudio();
+    if (!audioCtx) return;
+
+    const osc = audioCtx.createOscillator();
+    const gain = audioCtx.createGain();
+    osc.type = "triangle";
+    osc.frequency.setValueAtTime(320, audioCtx.currentTime);
+    osc.frequency.exponentialRampToValueAtTime(160, audioCtx.currentTime + 0.06);
+
+    gain.gain.setValueAtTime(0.08, audioCtx.currentTime);
+    gain.gain.exponentialRampToValueAtTime(0.001, audioCtx.currentTime + 0.065);
+
+    osc.connect(gain);
+    gain.connect(audioCtx.destination);
+    osc.start();
+    osc.stop(audioCtx.currentTime + 0.07);
+  }
+
+  function playCorrectSound() {
+    if (!soundEnabled) return;
+    initAudio();
+    if (!audioCtx) return;
+
+    const notes = [523.25, 659.25, 783.99, 1046.50]; // C5, E5, G5, C6
+    notes.forEach((freq, i) => {
+      const osc = audioCtx.createOscillator();
+      const gain = audioCtx.createGain();
+      osc.type = "sine";
+      const t = audioCtx.currentTime + i * 0.065;
+      osc.frequency.setValueAtTime(freq, t);
+      gain.gain.setValueAtTime(0.09, t);
+      gain.gain.exponentialRampToValueAtTime(0.001, t + 0.25);
+      osc.connect(gain);
+      gain.connect(audioCtx.destination);
+      osc.start(t);
+      osc.stop(t + 0.26);
+    });
+  }
+
+  function playWrongSound() {
+    if (!soundEnabled) return;
+    initAudio();
+    if (!audioCtx) return;
+
+    const notes = [240, 185];
+    notes.forEach((freq, i) => {
+      const osc = audioCtx.createOscillator();
+      const gain = audioCtx.createGain();
+      osc.type = "sawtooth";
+      const t = audioCtx.currentTime + i * 0.11;
+      osc.frequency.setValueAtTime(freq, t);
+      gain.gain.setValueAtTime(0.065, t);
+      gain.gain.exponentialRampToValueAtTime(0.001, t + 0.18);
+      osc.connect(gain);
+      gain.connect(audioCtx.destination);
+      osc.start(t);
+      osc.stop(t + 0.19);
+    });
+  }
+
+  function toggleSound() {
+    soundEnabled = !soundEnabled;
+    const btn = document.getElementById("soundToggleBtn");
+    if (soundEnabled) {
+      btn.textContent = "🔊 الصوت: مفعل";
+      btn.classList.add("btn-active");
+      playHoverSound();
+    } else {
+      btn.textContent = "🔇 الصوت: مكتوم";
+      btn.classList.remove("btn-active");
+    }
+  }
+
+  /* ============================================================
+     2. المؤثرات البصرية عند النقر (Ripple + Sparkles)
+     ============================================================ */
+  function spawnClickEffects(event, isCorrect) {
+    const btn = event.currentTarget;
+    if (btn) {
+      const rect = btn.getBoundingClientRect();
+      const ripple = document.createElement("span");
+      ripple.className = "click-ripple";
+      const size = Math.max(rect.width, rect.height);
+      ripple.style.width = ripple.style.height = size + "px";
+      ripple.style.left = (event.clientX - rect.left - size / 2) + "px";
+      ripple.style.top = (event.clientY - rect.top - size / 2) + "px";
+      ripple.style.background = isCorrect ? "rgba(34, 197, 94, 0.45)" : "rgba(239, 68, 68, 0.4)";
+      btn.appendChild(ripple);
+      setTimeout(() => ripple.remove(), 650);
+    }
+
+    // جزيئات متطايرة حول مؤشر الماوس
+    const colors = isCorrect ? ["#22c55e", "#10b981", "#38bdf8", "#facc15"] : ["#ef4444", "#f97316", "#fca5a5"];
+    const count = isCorrect ? 16 : 8;
+    for (let i = 0; i < count; i++) {
+      const p = document.createElement("div");
+      p.className = "sparkle-particle";
+      const angle = (Math.PI * 2 * i) / count + (Math.random() * 0.4);
+      const dist = 35 + Math.random() * 55;
+      p.style.left = event.clientX + "px";
+      p.style.top = event.clientY + "px";
+      p.style.width = (5 + Math.random() * 5) + "px";
+      p.style.height = p.style.width;
+      p.style.background = colors[i % colors.length];
+      p.style.setProperty("--dx", Math.cos(angle) * dist + "px");
+      p.style.setProperty("--dy", Math.sin(angle) * dist + "px");
+      document.body.appendChild(p);
+      setTimeout(() => p.remove(), 800);
+    }
+  }
+
+  /* ============================================================
+     3. استوديو الثيمات والتصميم والألوان والخطوط
+     ============================================================ */
+  function toggleStudio() {
+    const panel = document.getElementById("studioPanel");
+    const btn = document.getElementById("studioToggleBtn");
+    panel.classList.toggle("open");
+    btn.classList.toggle("btn-active");
+  }
+
+  function applyTheme(theme) {
+    document.body.setAttribute("data-theme", theme);
+    // إعادة ضبط التخصيصات اليدوية عند تغيير الثيم الكامل
+    document.documentElement.style.removeProperty("--accent");
+    document.documentElement.style.removeProperty("--primary");
+  }
+
+  function applyDesign(design) {
+    document.body.setAttribute("data-design", design);
+  }
+
+  function applyFont(fontFamily) {
+    document.documentElement.style.setProperty("--font-main", fontFamily);
+  }
+
+  function applyFontSize(size) {
+    document.documentElement.style.fontSize = size;
+  }
+
+  function setCustomAccent(hex, el) {
+    document.documentElement.style.setProperty("--accent", hex);
+    document.documentElement.style.setProperty("--primary", hex);
+    document.documentElement.style.setProperty("--primary-glow", hex + "55");
+    document.querySelectorAll(".swatch-btn").forEach(b => b.classList.remove("active"));
+    if (el) el.classList.add("active");
+  }
+
+  function toggleRefImage() {
+    const body = document.getElementById("refBody");
+    const icon = document.getElementById("refToggleIcon");
+    body.classList.toggle("open");
+    icon.textContent = body.classList.contains("open") ? "▲ إخفاء المرجع البصري" : "▼ إظهار المرجع البصري";
+  }
+
+  /* ============================================================
+     4. طرق العرض المتعددة ومنطق الأسئلة
+     ============================================================ */
+  function changeViewMode() {
+    viewMode = document.getElementById("viewModeSelect").value;
+    singleIndex = 0;
+    renderQuestions();
+  }
+
+  function getFilteredQuestions() {
+    const filter = document.getElementById("filterSelect").value;
+    return QUESTIONS.filter(q => {
+      if (filter === "highlight") return q.highlight;
+      if (filter === "unanswered") return userAnswers[q.id] === undefined;
+      if (filter === "wrong") return userAnswers[q.id] !== undefined && userAnswers[q.id] !== q.ans;
+      return true;
+    });
+  }
+
+  function stepSingle(delta) {
+    const filtered = getFilteredQuestions();
+    if (filtered.length === 0) return;
+    singleIndex = (singleIndex + delta + filtered.length) % filtered.length;
+    playHoverSound();
+    renderQuestions();
+  }
+
+  function jumpToSingle(val) {
+    const num = parseInt(val, 10);
+    const filtered = getFilteredQuestions();
+    const idx = filtered.findIndex(q => q.id === num);
+    if (idx !== -1) {
+      singleIndex = idx;
+      renderQuestions();
+    }
+  }
+
+  function updateStats() {
+    const total = QUESTIONS.length;
+    const answeredIds = Object.keys(userAnswers);
+    const answeredCount = answeredIds.length;
+    let correctCount = 0;
+    let wrongCount = 0;
+
+    answeredIds.forEach(id => {
+      const q = QUESTIONS.find(item => item.id === Number(id));
+      if (q && userAnswers[id] === q.ans) correctCount++;
+      else wrongCount++;
+    });
+
+    const pct = total > 0 ? Math.round((correctCount / total) * 100) : 0;
+    const progPct = total > 0 ? Math.round((answeredCount / total) * 100) : 0;
+
+    document.getElementById("answeredStat").textContent = `المُجاب: ${answeredCount} / ${total}`;
+    document.getElementById("correctStat").textContent = `صحيحة: ${correctCount}`;
+    document.getElementById("wrongStat").textContent = `خاطئة: ${wrongCount}`;
+    document.getElementById("scoreStat").textContent = `النتيجة: ${pct}%`;
+    document.getElementById("progressFill").style.width = `${progPct}%`;
+
+    const banner = document.getElementById("summaryBanner");
+    if (answeredCount === total) {
+      banner.style.display = "block";
+      document.getElementById("summaryTitle").textContent = `تم إكمال الاختبار بالكامل! درجتك: ${correctCount} من ${total} (${pct}%)`;
+      document.getElementById("summaryDesc").textContent =
+        pct >= 85 ? "ممتاز جداً! إتقان رائع لجميع محاور الصحة المجتمعية والأجزاء المظللة." :
+        pct >= 70 ? "جيد جداً! يمكنك تصفية الأسئلة الخاطئة من القائمة العلوية لمراجعتها." :
+        "استمر في المراجعة! استخدم خيار (الأسئلة الخاطئة للمراجعة) لتثبيت المعلومات.";
+    } else {
+      banner.style.display = "none";
+    }
+  }
+
+  function selectOption(event, qId, optIdx) {
+    if (userAnswers[qId] !== undefined) return;
+    const q = QUESTIONS.find(item => item.id === qId);
+    const isCorrect = q && optIdx === q.ans;
+
+    playClickSound();
+    spawnClickEffects(event, isCorrect);
+    setTimeout(() => {
+      if (isCorrect) playCorrectSound();
+      else playWrongSound();
+    }, 60);
+
+    userAnswers[qId] = optIdx;
+    updateStats();
+    renderQuestions();
+  }
+
+  function buildCardElement(q) {
+    const chosen = userAnswers[q.id];
+    const isAnswered = chosen !== undefined;
+    const isCorrect = isAnswered && chosen === q.ans;
+
+    const card = document.createElement("div");
+    card.className = "q-card";
+
+    const hlBadge = q.highlight ? `<span class="hl-tag">★ محدد بالأزرق في الملف</span>` : "";
+
+    let optsHtml = "";
+    q.opts.forEach((optText, idx) => {
+      let cls = "opt-btn";
+      if (isAnswered) {
+        if (idx === q.ans) cls += " correct";
+        else if (idx === chosen) cls += " wrong";
+      }
+      const disabledAttr = isAnswered ? "disabled" : "";
+      const hoverAttr = !isAnswered ? `onmouseenter="playHoverSound()"` : "";
+      optsHtml += `
+        <button class="${cls}" ${disabledAttr} ${hoverAttr} onclick="selectOption(event, ${q.id}, ${idx})">
+          <span class="opt-letter">${LETTERS[idx]}</span>
+          <span>${optText}</span>
+        </button>
+      `;
+    });
+
+    const expStyle = isAnswered ? "display:block;" : "display:none;";
+    const expClass = isAnswered && !isCorrect ? "explanation wrong-exp" : "explanation";
+    const statusPrefix = isCorrect ? "✔ إجابة صحيحة: " : `✖ إجابة خاطئة (الصحيح: ${LETTERS[q.ans]}) — `;
+
+    card.innerHTML = `
+      <div class="q-meta">
+        <span class="q-num">سؤال ${q.id}</span>
+        <div class="tags">
+          ${hlBadge}
+          <span class="topic-tag">${q.topic}</span>
+        </div>
+      </div>
+      <div class="q-text">${q.q}</div>
+      <div class="options">${optsHtml}</div>
+      <div class="${expClass}" style="${expStyle}">
+        <strong>${isAnswered ? statusPrefix : ""}</strong>${q.exp}
+      </div>
+    `;
+    return card;
+  }
+
+  function renderQuestions() {
+    const container = document.getElementById("quizContainer");
+    const singleNav = document.getElementById("singleNav");
+    container.innerHTML = "";
+    container.className = "";
+    singleNav.style.display = "none";
+
+    const filtered = getFilteredQuestions();
+
+    if (filtered.length === 0) {
+      container.innerHTML = `<div class="q-card" style="text-align:center;color:var(--muted);">لا توجد أسئلة مطابقة للتصفية الحالية.</div>`;
+      return;
+    }
+
+    if (viewMode === "single") {
+      singleNav.style.display = "flex";
+      if (singleIndex >= filtered.length) singleIndex = 0;
+      const currentQ = filtered[singleIndex];
+      document.getElementById("singleCounter").textContent = `سؤال ${currentQ.id} (${singleIndex + 1} من ${filtered.length})`;
+      container.appendChild(buildCardElement(currentQ));
+      return;
+    }
+
+    if (viewMode === "grid") {
+      container.className = "quiz-grid-2";
+    } else if (viewMode === "compact") {
+      container.className = "quiz-compact";
+    }
+
+    filtered.forEach(q => {
+      container.appendChild(buildCardElement(q));
+    });
+  }
+
+  function showAllAnswers() {
+    QUESTIONS.forEach(q => {
+      if (userAnswers[q.id] === undefined) userAnswers[q.id] = q.ans;
+    });
+    updateStats();
+    renderQuestions();
+  }
+
+  function resetQuiz() {
+    userAnswers = {};
+    singleIndex = 0;
+    document.getElementById("filterSelect").value = "all";
+    updateStats();
+    renderQuestions();
+    window.scrollTo({ top: 0, behavior: "smooth" });
+  }
+
+  /* ============================================================
+     5. قلم الليزر وأداة التحديد والرسم الاحترافي عالي الدقة (HiDPI Canvas)
+     ============================================================ */
+  const canvas = document.getElementById("annotationCanvas");
+  const ctx = canvas.getContext("2d");
+  const laserDot = document.getElementById("laserDot");
+
+  let toolMode = "none"; // none | laser | highlighter | pen | eraser
+  let inkColor = "#ef4444";
+  let strokeSize = 6;
+  let isDrawing = false;
+  let lastPoint = null;
+  let laserTrail = [];
+
+  function resizeCanvas() {
+    const dpr = window.devicePixelRatio || 1;
+    // حفظ الرسم الحالي قبل تغيير الحجم
+    const temp = document.createElement("canvas");
+    temp.width = canvas.width;
+    temp.height = canvas.height;
+    if (temp.width > 0 && temp.height > 0) {
+      temp.getContext("2d").drawImage(canvas, 0, 0);
+    }
+
+    canvas.width = window.innerWidth * dpr;
+    canvas.height = window.innerHeight * dpr;
+    canvas.style.width = window.innerWidth + "px";
+    canvas.style.height = window.innerHeight + "px";
+    ctx.setTransform(1, 0, 0, 1, 0, 0);
+    ctx.scale(dpr, dpr);
+
+    if (temp.width > 0 && temp.height > 0) {
+      ctx.drawImage(temp, 0, 0, temp.width / dpr, temp.height / dpr);
+    }
+  }
+  window.addEventListener("resize", resizeCanvas);
+  resizeCanvas();
+
+  function setToolMode(mode) {
+    toolMode = mode;
+    document.querySelectorAll(".tool-chip").forEach(c => c.classList.remove("active", "active-hl"));
+    laserDot.style.display = "none";
+    canvas.classList.remove("active-draw");
+
+    if (mode === "none") {
+      document.getElementById("btnPointerMode").classList.add("active");
+    } else if (mode === "laser") {
+      document.getElementById("btnLaserMode").classList.add("active");
+      laserDot.style.display = "block";
+    } else if (mode === "highlighter") {
+      document.getElementById("btnHighlightMode").classList.add("active-hl");
+      canvas.classList.add("active-draw");
+      if (strokeSize < 14) {
+        strokeSize = 18;
+        document.getElementById("strokeSizeSelect").value = "16";
+      }
+    } else if (mode === "pen") {
+      document.getElementById("btnPenMode").classList.add("active");
+      canvas.classList.add("active-draw");
+      if (strokeSize > 10) {
+        strokeSize = 4;
+        document.getElementById("strokeSizeSelect").value = "3";
+      }
+    } else if (mode === "eraser") {
+      document.getElementById("btnEraserMode").classList.add("active");
+      canvas.classList.add("active-draw");
+    }
+  }
+
+  function setInkColor(color, el) {
+    inkColor = color;
+    laserDot.style.background = color;
+    laserDot.style.boxShadow = `0 0 8px 3px ${color}, 0 0 22px 8px ${color}aa`;
+    document.querySelectorAll(".color-dot").forEach(d => d.classList.remove("selected"));
+    if (el) el.classList.add("selected");
+  }
+
+  function setStrokeSize(val) {
+    strokeSize = Number(val);
+  }
+
+  function clearCanvas() {
+    const dpr = window.devicePixelRatio || 1;
+    ctx.clearRect(0, 0, canvas.width / dpr, canvas.height / dpr);
+  }
+
+  // تتبع مؤشر الليزر المستمر
+  window.addEventListener("pointermove", (e) => {
+    if (toolMode === "laser") {
+      laserDot.style.left = e.clientX + "px";
+      laserDot.style.top = e.clientY + "px";
+    }
+  });
+
+  // الرسم والتحديد عالي الدقة على الكانفاس
+  canvas.addEventListener("pointerdown", (e) => {
+    if (toolMode === "none" || toolMode === "laser") return;
+    isDrawing = true;
+    lastPoint = { x: e.clientX, y: e.clientY };
+    canvas.setPointerCapture(e.pointerId);
+  });
+
+  canvas.addEventListener("pointermove", (e) => {
+    if (!isDrawing || !lastPoint) return;
+    const curr = { x: e.clientX, y: e.clientY };
+
+    ctx.save();
+    ctx.lineCap = "round";
+    ctx.lineJoin = "round";
+
+    if (toolMode === "eraser") {
+      ctx.globalCompositeOperation = "destination-out";
+      ctx.lineWidth = Math.max(24, strokeSize * 2);
+      ctx.strokeStyle = "rgba(0,0,0,1)";
+    } else if (toolMode === "highlighter") {
+      ctx.globalCompositeOperation = "multiply";
+      // في الوضع الليلي نستخدم screen أو source-over بشفافية
+      const theme = document.body.getAttribute("data-theme");
+      if (theme === "dark" || theme === "neon") {
+        ctx.globalCompositeOperation = "source-over";
+        ctx.globalAlpha = 0.28;
+      } else {
+        ctx.globalAlpha = 0.35;
+      }
+      ctx.lineWidth = strokeSize;
+      ctx.strokeStyle = inkColor;
+      ctx.lineCap = "square";
+    } else if (toolMode === "pen") {
+      ctx.globalCompositeOperation = "source-over";
+      ctx.globalAlpha = 0.95;
+      ctx.lineWidth = strokeSize;
+      ctx.strokeStyle = inkColor;
+      ctx.shadowColor = inkColor;
+      ctx.shadowBlur = 2;
+    }
+
+    ctx.beginPath();
+    ctx.moveTo(lastPoint.x, lastPoint.y);
+    // تنعيم المنحنيات لنقطة المنتصف لدقة احترافية
+    const midX = (lastPoint.x + curr.x) / 2;
+    const midY = (lastPoint.y + curr.y) / 2;
+    ctx.quadraticCurveTo(lastPoint.x, lastPoint.y, midX, midY);
+    ctx.lineTo(curr.x, curr.y);
+    ctx.stroke();
+    ctx.restore();
+
+    lastPoint = curr;
+  });
+
+  canvas.addEventListener("pointerup", (e) => {
+    isDrawing = false;
+    lastPoint = null;
+    try { canvas.releasePointerCapture(e.pointerId); } catch (_) {}
+  });
+
+  // التهيئة الأولية
+  setToolMode("none");
+  renderQuestions();
+</script>
+</body>
+</html>
